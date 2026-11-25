@@ -1,115 +1,5 @@
 [
   {
-    "date": "2026-10-17",
-    "episode": "EP706",
-    "market_view": "熊中帶牛",
-    "host_short": "熊中帶牛",
-    "stocks": [
-      {
-        "code": "TSLA",
-        "name": "Tesla",
-        "rating": "有趣題材",
-        "theme": "** 電動車／火箭技術整合／自動駕駛"
-      },
-      {
-        "code": "P911.DE",
-        "name": "Porsche AG",
-        "rating": "背景提及",
-        "theme": "** 豪華車／性能車"
-      },
-      {
-        "code": "RACE",
-        "name": "Ferrari",
-        "rating": "背景提及",
-        "theme": "** 超豪華車"
-      },
-      {
-        "code": "AAPL",
-        "name": "Apple",
-        "rating": "背景提及",
-        "theme": "** 摺疊手機／消費電子"
-      },
-      {
-        "code": "2330／TSM",
-        "name": "台積電",
-        "rating": "認同前景",
-        "theme": "** AI晶圓代工／先進製程／估值修正"
-      },
-      {
-        "code": "AMD",
-        "name": "Advanced Micro Devices",
-        "rating": "持續關注",
-        "theme": "** AI加速器／半導體"
-      },
-      {
-        "code": "NVDA",
-        "name": "Nvidia",
-        "rating": "認同前景",
-        "theme": "** AI運算／GPU／Neo Cloud生態系"
-      },
-      {
-        "code": "CRWV",
-        "name": "CoreWeave",
-        "rating": "保留觀察",
-        "theme": "** Neo Cloud／AI資料中心／信用風險"
-      },
-      {
-        "code": "NBIS",
-        "name": "Nebius Group",
-        "rating": "保留觀察",
-        "theme": "** Neo Cloud／AI基礎設施"
-      },
-      {
-        "code": "ORCL",
-        "name": "Oracle",
-        "rating": "背景提及",
-        "theme": "** 雲端運算／AI基礎設施"
-      },
-      {
-        "code": "CRM",
-        "name": "Salesforce",
-        "rating": "認同前景",
-        "theme": "** 企業軟體／AI應用"
-      },
-      {
-        "code": "AVGO",
-        "name": "Broadcom",
-        "rating": "認同前景",
-        "theme": "** AI ASIC／網通／光互連"
-      },
-      {
-        "code": "ALAB",
-        "name": "Astera Labs",
-        "rating": "認同前景",
-        "theme": "** AI資料中心連接晶片"
-      },
-      {
-        "code": "MU",
-        "name": "Micron Technology",
-        "rating": "保留觀察",
-        "theme": "** 記憶體／HBM景氣循環"
-      },
-      {
-        "code": "2454",
-        "name": "聯發科",
-        "rating": "持續關注",
-        "theme": "** AI ASIC／手機晶片"
-      },
-      {
-        "code": "MSFT",
-        "name": "Microsoft",
-        "rating": "背景提及",
-        "theme": "** 雲端運算／企業軟體"
-      }
-    ],
-    "signals": [
-      "短線轉保守，市場強勢股快速減少",
-      "硬體退潮，資金開始轉向軟體",
-      "AI基本面仍強，但估值與信用風險升溫"
-    ],
-    "digest": "主持人認為短線盤面已進入相對警戒狀態：強勢股快速減少，許多硬體、記憶體與半導體標的跌破季線，台積電繳出良好成績卻無法帶動反彈，是重要的「利多不漲」訊號。不過AMD、Nvidia及台積電等產業端說法仍正向，因此暫時較像技術修正與估值壓縮，真正關鍵是下一波反彈能否成功。操作上仍維持六至七成以上部位，但降低動能題材、保留現金，避免槓桿抄底。產業主軸是AI硬體退潮與軟體接棒，資金可能依Infrastructure、Platform、Application三階段轉向Software。Broadcom基本面仍獲肯定，市占下降不等於停止成長；CoreWeave、Nebius風險偏高，但最差情境可能是被巨頭承接，而非業務完全消失，股價仍可能大幅崩跌。"
-  },
-  {
     "date": "2026-10-21",
     "episode": "EP707",
     "market_view": "牛中帶熊",
@@ -582,5 +472,61 @@
       "AI長期趨勢未改，2028年逆風升高"
     ],
     "digest": "主持人認為本輪股災已由黃仁勳離場、監管等事件利空，轉化為跌停鎖死、質押壓力及受迫砍倉構成的流動性危機；短線仍偏空，但成交放大後可能出現暴力反彈。他強調降低槓桿、保留現金與等待反轉訊號。產業面仍認為2027年AI需求相對確定，關鍵零組件持續缺貨，惟Nvidia接班與2028年產品路線可能形成小幅下修。台積電基本面未明顯改變；Nvidia估值雖低但治理風險升高；Oracle與SoftBank需注意資料中心融資及高槓桿；Google等ASIC業者可能趁產品空窗搶占市場，AAOI則受惠光通訊需求與政策替代，但籌資稀釋仍是風險。"
+  },
+  {
+    "date": "2026-11-25",
+    "episode": "EP717",
+    "market_view": "熊中帶牛",
+    "host_short": "熊中帶牛",
+    "stocks": [
+      {
+        "code": "NVDA",
+        "name": "輝達",
+        "rating": "保留觀察",
+        "theme": "** AI GPU／資料中心／先進光通訊與散熱"
+      },
+      {
+        "code": "TSLA",
+        "name": "特斯拉",
+        "rating": "有趣題材",
+        "theme": "** AI／機器人／衛星／集團整合"
+      },
+      {
+        "code": "NET",
+        "name": "Cloudflare",
+        "rating": "背景提及",
+        "theme": "** 雲端資安／邊緣網路"
+      },
+      {
+        "code": "CRWD",
+        "name": "CrowdStrike",
+        "rating": "背景提及",
+        "theme": "** 端點資安／雲端資安平台"
+      },
+      {
+        "code": "9984",
+        "name": "軟銀集團",
+        "rating": "保留觀察",
+        "theme": "** AI 投資／資產負債表／槓桿風險"
+      },
+      {
+        "code": "ARM",
+        "name": "Arm Holdings",
+        "rating": "背景提及",
+        "theme": "** 半導體 IP／AI 邊緣運算／軟銀資產價值"
+      },
+      {
+        "code": "2330",
+        "name": "台積電",
+        "rating": "背景提及",
+        "theme": "** 先進製程／AI 晶片代工／台股權值"
+      }
+    ],
+    "signals": [
+      "本波偏修正，反彈後仍有更大風險",
+      "漲價零組件退潮，轉向技術升級受惠股",
+      "降槓桿、縮小能力圈，優先確保存活"
+    ],
+    "digest": "主持人認為本波較像劇烈修正，直接一路崩跌的機率偏低，重殺後可能出現反彈；但他猜測真正的系統性風險或許仍在後面。操作上強調降槓桿、縮小能力圈、限制加碼上限，避免在高波動中做過多冗餘判斷。產業主軸集中於 AI 資料中心與零組件：黃仁勳回任降低光通訊、散熱及先進材料 roadmap 停滯的不確定性，但政治調查、對中算力限制與訂單遞延仍在。主持人認為既有缺貨漲價交易可能退潮，長料與依賴 ASP 上修的公司風險較高，後續應轉向技術升級、半導體設備等具實質附加價值的方向；同時關注馬斯克在衛星、AI、機器人及集團整合上的潛在帶動力。"
   }
 ]
