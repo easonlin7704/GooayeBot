@@ -1,127 +1,5 @@
 [
   {
-    "date": "2026-10-31",
-    "episode": "EP710",
-    "market_view": "強熊",
-    "host_short": "強熊",
-    "stocks": [
-      {
-        "code": "AAPL",
-        "name": "Apple",
-        "rating": "認同前景",
-        "theme": "** 消費電子／大型科技股／現金流防禦"
-      },
-      {
-        "code": "MSFT",
-        "name": "Microsoft",
-        "rating": "認同前景",
-        "theme": "** 雲端運算／企業軟體／AI基礎建設"
-      },
-      {
-        "code": "GOOGL",
-        "name": "Alphabet",
-        "rating": "保留觀察",
-        "theme": "** 生成式AI／搜尋廣告／雲端運算"
-      },
-      {
-        "code": "META",
-        "name": "Meta Platforms",
-        "rating": "保留觀察",
-        "theme": "** 數位廣告／生成式AI／大型科技資本支出"
-      },
-      {
-        "code": "AMZN",
-        "name": "Amazon",
-        "rating": "保留觀察",
-        "theme": "** 雲端運算／AI資本支出／電商"
-      },
-      {
-        "code": "INTC",
-        "name": "Intel",
-        "rating": "保留觀察",
-        "theme": "** 伺服器CPU／PC半導體／先進封裝"
-      },
-      {
-        "code": "AMD",
-        "name": "Advanced Micro Devices",
-        "rating": "持續關注",
-        "theme": "** 伺服器CPU／AI加速器／X86市占"
-      },
-      {
-        "code": "SNDK",
-        "name": "Sandisk",
-        "rating": "持續關注",
-        "theme": "** NAND儲存／AI伺服器記憶體"
-      },
-      {
-        "code": "NVDA",
-        "name": "Nvidia",
-        "rating": "背景提及",
-        "theme": "** AI加速器／光通訊供應鏈／供應鏈管理"
-      },
-      {
-        "code": "MRVL",
-        "name": "Marvell Technology",
-        "rating": "認同前景",
-        "theme": "** AI ASIC／光通訊／垂直整合"
-      },
-      {
-        "code": "LITE",
-        "name": "Lumentum",
-        "rating": "認同前景",
-        "theme": "** 光通訊元件／AI資料中心互連"
-      },
-      {
-        "code": "AVGO",
-        "name": "Broadcom",
-        "rating": "持續關注",
-        "theme": "** AI ASIC／網通晶片／光通訊"
-      },
-      {
-        "code": "4062.T",
-        "name": "IBIDEN",
-        "rating": "保留觀察",
-        "theme": "** ABF載板／EMIB先進封裝"
-      },
-      {
-        "code": "3037",
-        "name": "欣興",
-        "rating": "保留觀察",
-        "theme": "** ABF載板／先進封裝／AI伺服器"
-      },
-      {
-        "code": "3363",
-        "name": "上詮",
-        "rating": "保留觀察",
-        "theme": "** FAU／矽光子／光通訊"
-      },
-      {
-        "code": "3008",
-        "name": "大立光",
-        "rating": "認同前景",
-        "theme": "** FAU／精密光學加工／矽光子"
-      },
-      {
-        "code": "2454",
-        "name": "聯發科",
-        "rating": "背景提及",
-        "theme": "** IC設計／邊緣AI／高階手機晶片"
-      },
-      {
-        "code": "2409",
-        "name": "友達",
-        "rating": "背景提及",
-        "theme": "** 面板／顯示器／AI轉型"
-      }
-    ],
-    "signals": [
-      "利多不漲，盤面進入詭譎崩壞階段",
-      "融資斷頭將至，正二籌碼仍是隱憂",
-      "降槓桿、少操作，回歸現金流與估值"
-    ],
-    "digest": "主持人認為盤面已由難做轉為詭譎、接近崩壞，反彈快速失敗，融資追繳與正二籌碼可能放大下跌；但AI雲端、伺服器CPU需求尚未明確轉空，因此不主張未見產業破壞便全面翻空。核心主軸是市場由營收增速轉向自由現金流與財務穩健度，以及伺服器CPU、記憶體、載板和光通訊的供需瓶頸。Apple與Microsoft因現金流穩健而逆勢強勢；Intel需求強但受PC、X86市占、產能和載板限制；Marvell整合光通訊方向獲其認同；上詮訂單仍待確認，大立光技術與資本較受肯定但估值不低。操作上強調降槓桿、減少情緒交易、慢慢買並優先保住已有資產。"
-  },
-  {
     "date": "2026-11-04",
     "episode": "EP711",
     "market_view": "熊中帶牛",
@@ -552,5 +430,55 @@
       "重視安全邊際，不追高也不搶補漲"
     ],
     "digest": "主持人將本輪行情定義為強勁反彈而非已確認翻多，上方季線仍是重要分界；他利用反彈作為「人道走廊」減碼，規劃保留約15%至20%現金，降低純AI硬體、政治與產業循環風險。AI整體需求尚未被否定，但中國算力封鎖可能形成短期需求空窗，漲價過猛的零組件也需留意報價反轉。市場主軸正由舊AI硬體轉往衛星與可能接棒的資安。NVIDIA太空運算架構驗證衛星題材，但FCC核准數量不能直接等同短期部署量。台積電產業地位未受否定，但相較大跌後的中小型股已不再便宜；CoreWeave募資結果尚可，顯示資料中心融資風險逐步拆彈。主持人更重視價格、價值、安全邊際與經營者誠信，不偏好追逐牽強的二線補漲。"
+  },
+  {
+    "date": "2026-12-05",
+    "episode": "EP720",
+    "market_view": "熊中帶牛",
+    "host_short": "熊中帶牛",
+    "stocks": [
+      {
+        "code": "ANTH／代號依上市資訊為準",
+        "name": "Anthropic",
+        "rating": "保留觀察",
+        "theme": "** 生成式AI／企業軟體／資安與資料治理"
+      },
+      {
+        "code": "PANW",
+        "name": "Palo Alto Networks",
+        "rating": "背景提及",
+        "theme": "** 企業資安平台／網路安全"
+      },
+      {
+        "code": "CRWD",
+        "name": "CrowdStrike",
+        "rating": "背景提及",
+        "theme": "** 端點資安／雲端資安平台"
+      },
+      {
+        "code": "NVDA",
+        "name": "Nvidia",
+        "rating": "保留觀察",
+        "theme": "** AI加速器／美中科技管制／公司治理"
+      },
+      {
+        "code": "XYZ",
+        "name": "Block",
+        "rating": "背景提及",
+        "theme": "** 金融科技／支付軟體／高估值成長股"
+      },
+      {
+        "code": "TDOC",
+        "name": "Teladoc Health",
+        "rating": "背景提及",
+        "theme": "** 遠距醫療／高估值軟體股"
+      }
+    ],
+    "signals": [
+      "持現金15%至20%，進入保守觀察",
+      "資金由AI硬體轉向衛星與軟體資安",
+      "軟體估值彈性大，停損停利更重要"
+    ],
+    "digest": "主持人認為市場利空仍在、盤勢結構已與過去不同，因此把現金提高至15%至20%，但仍維持至少約八成持股，也未建立空單。資金主軸正從老AI硬體轉向衛星與軟體，尤其資安股明顯發動。資安受惠邏輯主要來自企業恐慌、法規及預算增加，但許多事件根源其實是釣魚、社交工程與員工訓練，採購設備未必能解決。主持人持有Anthropic並注意其創高，但強調軟體股估值高、缺乏本益比支撐，反轉可能非常劇烈；Palo Alto、CrowdStrike被用來說明產品效益邊界，Block與Teladoc則是過往軟體股重挫案例。對Nvidia相關政治與內控事件，他不猜最終結果，而是用提高現金因應不確定性。"
   }
 ]
