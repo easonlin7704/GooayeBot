@@ -1,43 +1,5 @@
 [
   {
-    "date": "2026-11-07",
-    "episode": "EP712",
-    "market_view": "熊中帶牛",
-    "host_short": "熊中帶牛",
-    "stocks": [
-      {
-        "code": "2330",
-        "name": "台積電",
-        "rating": "背景提及",
-        "theme": "** AI晶圓代工／供應鏈砍單傳導"
-      },
-      {
-        "code": "9984.T",
-        "name": "SoftBank Group",
-        "rating": "保留觀察",
-        "theme": "** AI資本支出／資料中心設備砍單"
-      },
-      {
-        "code": "PLTR",
-        "name": "Palantir Technologies",
-        "rating": "有趣題材",
-        "theme": "** AI軟體／企業與政府資料分析"
-      },
-      {
-        "code": "NFLX",
-        "name": "Netflix",
-        "rating": "保留觀察",
-        "theme": "** 串流媒體／訂閱經濟"
-      }
-    ],
-    "signals": [
-      "超跌後反彈機率高，但未確認重返多頭",
-      "AI資料中心須緊盯新許可與砍單訊號",
-      "提高現金、控制槓桿，先求活過股災"
-    ],
-    "digest": "主持人已將本波定調為股災，認為國安基金、極端乖離與VIX升高，使短線高機率出現反彈，但不再預設拉回後必然展開新多頭。操作上保留最後一次加碼額度，反彈後傾向提高現金，並以能否站穩季線作為重要判斷。產業主軸集中於AI資料中心政策與砍單傳導：2027年前既有工程應仍有支撐，但若美國開始卡新許可，可能提前反映2028至2029年需求風險。SoftBank設備取消訂單僅是待觀察訊號，不能直接定調AI泡沫；台積電則被用來說明高違約代價的核心訂單通常較晚遭砍。Palantir是從電話會議發掘機會的研究案例，Netflix僅屬正面用戶心得，並非完整投資看法。"
-  },
-  {
     "date": "2026-11-11",
     "episode": "EP713",
     "market_view": "牛熊拉鋸",
@@ -516,5 +478,115 @@
       "優先選近兩季可兌現獲利的公司"
     ],
     "digest": "主持人認為市場仍在戰場整理期，老AI短線可能持續偏弱，出口調查、訂單錯配與延遲使買方縮手；但他仍相信AI與訂單為真，長期機會未消失。核心主軸是AI伺服器OEM／ODM的營運資金風險，以及資安與資安IPC輪動。判斷ODM不能一概而論，應拆解Buy and Sell或Consignment、客戶是科技巨頭或Neo Cloud、庫存及現金流；廣達可能因現金流較佳相對抗壓，技嘉僅為貨物流向追查案例，不能直接認定違規。資安類股因企業意識提升而有題材，但數字容易被喊得過高。操作上不因套牢加碼，優先選未來一至兩季可兌現營收獲利者，並以資金控管確保能活過波動。"
+  },
+  {
+    "date": "2026-12-12",
+    "episode": "EP722",
+    "market_view": "熊中帶牛",
+    "host_short": "熊中帶牛",
+    "stocks": [
+      {
+        "code": "META",
+        "name": "Meta Platforms",
+        "rating": "保留觀察",
+        "theme": "** AI Agent／社群平台／數位廣告"
+      },
+      {
+        "code": "GOOGL",
+        "name": "Alphabet",
+        "rating": "認同前景",
+        "theme": "** 生成式AI／雲端運算／大型語言模型"
+      },
+      {
+        "code": "DELL",
+        "name": "Dell Technologies",
+        "rating": "保留觀察",
+        "theme": "** AI伺服器／Neo Cloud供應鏈"
+      },
+      {
+        "code": "VRT",
+        "name": "Vertiv",
+        "rating": "保留觀察",
+        "theme": "** 資料中心散熱／電力基礎設施"
+      },
+      {
+        "code": "CAT",
+        "name": "Caterpillar",
+        "rating": "背景提及",
+        "theme": "** 資料中心備援電力／重型設備"
+      },
+      {
+        "code": "MRVL",
+        "name": "Marvell Technology",
+        "rating": "背景提及",
+        "theme": "** AI ASIC／光通訊整合"
+      },
+      {
+        "code": "LITE",
+        "name": "Lumentum Holdings",
+        "rating": "保留觀察",
+        "theme": "** 光通訊雷射／資料中心互連"
+      },
+      {
+        "code": "NVDA",
+        "name": "NVIDIA",
+        "rating": "持續關注",
+        "theme": "** AI GPU／晶片租賃／出口管制"
+      },
+      {
+        "code": "CRWV",
+        "name": "CoreWeave",
+        "rating": "背景提及",
+        "theme": "** Neo Cloud／GPU雲端租賃"
+      },
+      {
+        "code": "INTC",
+        "name": "Intel",
+        "rating": "背景提及",
+        "theme": "** AI晶片／企業級運算／出口管制"
+      },
+      {
+        "code": "AMD",
+        "name": "Advanced Micro Devices",
+        "rating": "背景提及",
+        "theme": "** AI加速器／出口管制"
+      },
+      {
+        "code": "AVGO",
+        "name": "Broadcom",
+        "rating": "認同前景",
+        "theme": "** AI ASIC／網通晶片"
+      },
+      {
+        "code": "GRMN",
+        "name": "Garmin",
+        "rating": "背景提及",
+        "theme": "** 穿戴裝置／運動科技"
+      },
+      {
+        "code": "2383",
+        "name": "台光電",
+        "rating": "有趣題材",
+        "theme": "** M10高階材料／低軌衛星／高頻高速銅箔基板"
+      },
+      {
+        "code": "2308",
+        "name": "台達電",
+        "rating": "背景提及",
+        "theme": "** 電源管理／資料中心基礎設施"
+      },
+      {
+        "code": "4689",
+        "name": "LY Corporation",
+        "rating": "保留觀察",
+        "theme": "** 通訊軟體／注意力經濟"
+      }
+    ],
+    "signals": [
+      "短線偏空，但長期仍押注AI奇點",
+      "AI零組件開始修單，上游相對穩定",
+      "Neo Cloud危機加速算力向巨頭集中"
+    ],
+    "digest": "主持人短期因大盤位於季線下、反彈受壓而偏空看待，未積極加空，選擇降低多方力量並承受波動；長期仍相信AI奇點與技術大躍遷，重點是避免槓桿爆倉。產業主軸為Neo Cloud融資危機與AI供應鏈修單：Nscale問題可能拖累伺服器、散熱及設備商，但資產也可能被大型科技公司承接，對產業中性、對供應鏈議價不利。CSP機櫃規劃暫未改變，部分零組件預測下修，上游晶片、封裝與載板尚未見明顯調整。NVIDIA租賃模式需追蹤資產歸屬、折舊與毛利率；Broadcom財報良好卻漲不動，顯示基本面短期可能失效。"
   }
 ]
