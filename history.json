@@ -1,55 +1,5 @@
 [
   {
-    "date": "2026-11-14",
-    "episode": "EP714",
-    "market_view": "牛熊拉鋸",
-    "host_short": "牛熊拉鋸",
-    "stocks": [
-      {
-        "code": "NVDA",
-        "name": "NVIDIA",
-        "rating": "保留觀察",
-        "theme": "** AI GPU／AI伺服器／創辦人接班風險"
-      },
-      {
-        "code": "AMD",
-        "name": "超微",
-        "rating": "有趣題材",
-        "theme": "** AI加速器／GPU競爭／輝達替代方案"
-      },
-      {
-        "code": "GOOGL",
-        "name": "Alphabet",
-        "rating": "背景提及",
-        "theme": "** 自研AI晶片／雲端運算／AI基礎設施"
-      },
-      {
-        "code": "AAPL",
-        "name": "Apple",
-        "rating": "背景提及",
-        "theme": "** 創辦人交棒／供應鏈管理／伺服器標準化"
-      },
-      {
-        "code": "NKE",
-        "name": "Nike",
-        "rating": "背景提及",
-        "theme": "** 公司治理／供應鏈管理"
-      },
-      {
-        "code": "MS",
-        "name": "Morgan Stanley",
-        "rating": "背景提及",
-        "theme": "** 外資籌碼／券商分點／金融機構"
-      }
-    ],
-    "signals": [
-      "黃仁勳離職將改寫輝達長線敘事",
-      "ASIC與AMD承接短線輪動資金",
-      "晶片波動放大，先避開水岸第一排"
-    ],
-    "digest": "主持人認為目前市場進入牛熊拉鋸，重大消息常已被提前定價，不能直覺判斷漲跌。核心主軸是黃仁勳離職對輝達長線敘事、AI規格推進及台灣供應鏈估值的影響，以及資金短線轉向AMD與ASIC。輝達大跌後可有短線交易機會，但失去創辦人、缺乏接班安排及可能另行創業，均使長期風險升高。台灣供應鏈仍受Out of China政策支撐，不至於因黃仁勳離開而全面失去訂單；真正需留意的是依靠輝達激進升規格、享有高倍數的公司。主持人已降低晶片曝險，等待局勢穩定。"
-  },
-  {
     "date": "2026-11-18",
     "episode": "EP715",
     "market_view": "熊中帶牛",
@@ -624,5 +574,115 @@
       "保留現金、指數為核心，避免追避風港"
     ],
     "digest": "主持人認為市場已從大量賣壓轉為買盤乾涸，許多中小股籌碼看似乾淨，少量賣單仍能持續壓價；因此短線下檔可能相對有限並具反彈條件，但反彈遲遲未出現，顯示衰退與信用風險仍在。操作上保留現金，以指數和大型股為核心，小型股嚴守流動性與部位上限。產業主軸是AI資金由「做鏟子」轉向「用鏟子」，美股因應用端選項多而較具吸引力，台股則面臨硬體估值封頂與應用公司稀少的問題。主持人產業面認同亞馬遜推動開放模型；對Oracle、軟銀等融資與客戶集中風險保持警惕；台積電、聯發科、NVIDIA與Broadcom主要作為大型AI標的及供應鏈背景提及。"
+  },
+  {
+    "date": "2026-12-19",
+    "episode": "EP724",
+    "market_view": "牛熊拉鋸",
+    "host_short": "牛熊拉鋸",
+    "stocks": [
+      {
+        "code": "AVGO",
+        "name": "博通",
+        "rating": "持續關注",
+        "theme": "** AI半導體／ASIC／老AI"
+      },
+      {
+        "code": "TSM",
+        "name": "台積電",
+        "rating": "認同前景",
+        "theme": "** 先進製程／AI晶片／景氣循環"
+      },
+      {
+        "code": "PANW",
+        "name": "Palo Alto Networks",
+        "rating": "認同前景",
+        "theme": "** 資安平台化／Zero Trust／AI對抗AI"
+      },
+      {
+        "code": "CRWD",
+        "name": "CrowdStrike",
+        "rating": "認同前景",
+        "theme": "** 端點資安／AI威脅調查／平台整合"
+      },
+      {
+        "code": "NET",
+        "name": "Cloudflare",
+        "rating": "認同前景",
+        "theme": "** Zero Trust／雲端資安／AI應用"
+      },
+      {
+        "code": "OKTA",
+        "name": "Okta",
+        "rating": "認同前景",
+        "theme": "** 身分驗證／權限管理／Zero Trust"
+      },
+      {
+        "code": "FTNT",
+        "name": "Fortinet",
+        "rating": "持續關注",
+        "theme": "** 網路安全／資安硬體／平台整合"
+      },
+      {
+        "code": "ZS",
+        "name": "Zscaler",
+        "rating": "認同前景",
+        "theme": "** Zero Trust／雲端存取安全"
+      },
+      {
+        "code": "JPM",
+        "name": "JPMorgan Chase",
+        "rating": "持續關注",
+        "theme": "** 金融資安／PQC／AI代理"
+      },
+      {
+        "code": "ANET",
+        "name": "Arista Networks",
+        "rating": "認同前景",
+        "theme": "** AI網路／資料中心交換器"
+      },
+      {
+        "code": "APP",
+        "name": "AppLovin",
+        "rating": "認同前景",
+        "theme": "** AI廣告科技／應用變現"
+      },
+      {
+        "code": "PLTR",
+        "name": "Palantir",
+        "rating": "認同前景",
+        "theme": "** 企業AI平台／政府與商業資料分析"
+      },
+      {
+        "code": "INTC",
+        "name": "Intel",
+        "rating": "背景提及",
+        "theme": "** 伺服器換機／PQC／企業端硬體"
+      },
+      {
+        "code": "AMD",
+        "name": "Advanced Micro Devices",
+        "rating": "背景提及",
+        "theme": "** 伺服器換機／PQC／AI運算"
+      },
+      {
+        "code": "GOOG",
+        "name": "Alphabet",
+        "rating": "背景提及",
+        "theme": "** 雲端資安／AI平台"
+      },
+      {
+        "code": "000063",
+        "name": "中興通訊",
+        "rating": "背景提及",
+        "theme": "** 中美科技管制／中國自主替代"
+      }
+    ],
+    "signals": [
+      "資金由賣鏟子轉向AI應用與資安",
+      "資安平台化與PQC換機需求升溫",
+      "題材行情仍強，但全面噴射難重現"
+    ],
+    "digest": "主持人認為2026年題材接力快速，全年屬少見的好做行情，7月與11月雖劇烈修正，但指數仍有正報酬，尚非其心中的真正股災。因即將出國，他已提前結帳並把部位降至中性。資金正由AI「賣鏟子」轉往軟體、資安等「用鏟子」方向，但跌深老AI若營收獲利未消失，仍可能屬錯殺。核心產業為資安平台化與PQC換機：AI攻擊促使企業由拼裝工具轉向一站式平台、Zero Trust及端點管理；較新硬體可用軟體更新，真正換機需求來自過舊設備。博通是其持股但近期未表態；台積電被用來說明獲利小幅下修也可能造成股價過度反應；PANW、CRWD、NET、OKTA、FTNT及ZS則被視為資安整合趨勢的觀察重點。"
   }
 ]

@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>股癌研報 · EP724 | 🌧️ · 2026-12-19</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, "Microsoft JhengHei", "PingFang TC", "Noto Sans CJK TC", "Noto Sans TC", sans-serif; background: #eef1f5; color: #1a1a2e; line-height: 1.75; font-size: 15px; overflow-x: hidden; }
+.cover { background: linear-gradient(160deg, #0d2137 60%, #1a3a5c); border-bottom: 4px solid #c89b32; }
+.cover-inner { max-width: 860px; margin: 0 auto; padding: 52px 32px 44px; text-align: center; }
+.cover h1 { font-size: 2em; font-weight: 700; letter-spacing: 3px; color: white; margin-bottom: 8px; }
+.cover-subtitle { color: #c89b32; font-size: 1.25em; font-weight: 600; margin-bottom: 24px; }
+.cover-ep { color: #b0c8de; font-size: 0.95em; margin-bottom: 4px; }
+.cover-date { color: #7a9ab5; font-size: 0.85em; margin-bottom: 28px; }
+.cover-disclaimer { font-size: 0.78em; color: #4a6a85; line-height: 1.6; }
+.container { max-width: 860px; margin: 0 auto; padding: 28px 24px 60px; }
+.summary-card { background: white; border-radius: 8px; border: 1px solid #d8dde8; box-shadow: 0 2px 12px rgba(0,0,0,.07); margin-bottom: 28px; overflow: hidden; }
+.summary-header { background: #0d2137; color: white; padding: 12px 20px; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.summary-title { font-size: 1em; font-weight: 700; letter-spacing: 1px; }
+.badge { display: inline-block; padding: 3px 10px; border-radius: 12px; font-size: .82em; font-weight: 700; }
+.badge-bull { background: #c89b32; color: white; }
+.badge-bear { background: #c0392b; color: white; }
+.badge-neutral { background: #5a6a7a; color: white; }
+.summary-grid { display: grid; grid-template-columns: 1fr 1fr; }
+.summary-section { padding: 16px 20px; border-right: 1px solid #e8eaf0; border-bottom: 1px solid #e8eaf0; min-width: 0; }
+.summary-section:nth-child(even) { border-right: none; }
+.signals-section { grid-column: 1 / -1; border-right: none; }
+.risks-section { grid-column: 1 / -1; border-right: none; border-bottom: none; }
+.summary-section h4 { color: #0d2137; font-size: .8em; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 10px; padding-bottom: 4px; border-bottom: 2px solid #c89b32; display: inline-block; }
+.signals-section ol { display: flex; gap: 10px; flex-wrap: wrap; list-style: none; counter-reset: sig; }
+.signals-section li { counter-increment: sig; flex: 1 1 200px; background: #f5f7fb; border-left: 3px solid #c89b32; padding: 6px 10px; border-radius: 0 4px 4px 0; font-size: .88em; color: #2c2c3e; }
+.signals-section li::before { content: counter(sig) ". "; font-weight: 700; color: #c89b32; }
+.summary-table { width: 100%; border-collapse: collapse; font-size: .83em; }
+.summary-table th { background: #f0f3f8; color: #0d2137; padding: 5px 8px; text-align: left; font-weight: 600; }
+.summary-table td { padding: 4px 8px; border-bottom: 1px solid #eef0f5; color: #2c2c3e; }
+.summary-table td, .summary-table th { word-break: break-word; }
+.summary-table .code { font-weight: 700; color: #0f3460; white-space: nowrap; }
+.r-sbull { color: #c0392b; font-weight: 700; } .r-bull { color: #b8860b; font-weight: 700; }
+.r-watch { color: #2980b9; } .r-neutral { color: #7f8c8d; } .r-bear { color: #884400; }
+.weight { font-weight: 700; color: #c89b32; }
+.risks-section ul { padding-left: 0; display: flex; flex-wrap: wrap; gap: 6px 20px; }
+.risks-section li { list-style: none; font-size: .88em; color: #2c2c3e; padding-left: 14px; position: relative; }
+.risks-section li::before { content: "▸"; color: #c89b32; position: absolute; left: 0; font-weight: 700; }
+.report-content { background: white; border-radius: 8px; border: 1px solid #d8dde8; padding: 28px 32px; box-shadow: 0 2px 12px rgba(0,0,0,.07); }
+.report-content h1 { background: #0d2137; color: white; padding: 10px 16px; margin: 28px -32px 18px; font-size: 1.05em; letter-spacing: .5px; }
+.report-content h1:first-child { margin-top: -28px; border-radius: 7px 7px 0 0; }
+.report-content h2 { color: #0d2137; font-size: 1em; margin: 20px 0 10px; padding-bottom: 4px; border-bottom: 2px solid #c89b32; display: inline-block; }
+.report-content h3 { background: #f5f7fb; color: #0f3460; padding: 7px 14px; margin: 16px 0 10px; font-size: .98em; border-left: 3px solid #c89b32; border-radius: 0 4px 4px 0; }
+.report-content p { margin: 8px 0; color: #2c2c3e; font-size: .94em; }
+.report-content ul, .report-content ol { padding-left: 22px; margin: 8px 0; }
+.report-content li { margin: 4px 0; color: #2c2c3e; font-size: .92em; }
+.report-content li::marker { color: #c89b32; }
+.report-content strong { color: #0d2137; font-weight: 600; }
+.report-content em { color: #5a6a7a; }
+.report-content blockquote { border-left: 3px solid #c89b32; background: #fdfbf3; padding: 10px 16px; margin: 12px 0; color: #555; border-radius: 0 4px 4px 0; }
+.report-content table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: .88em; }
+.report-content thead tr { background: #0d2137; color: white; }
+.report-content thead th { padding: 9px 12px; text-align: left; font-weight: 600; }
+.report-content tbody tr:nth-child(even) { background: #f5f7fb; }
+.report-content tbody tr:hover { background: #eef2f7; }
+.report-content td { padding: 7px 12px; border-bottom: 1px solid #e0e4ea; color: #2c2c3e; }
+.report-content hr { border: none; border-top: 1px solid #d8dde8; margin: 24px 0; }
+.page-footer { text-align: center; color: #8a9ab5; font-size: .8em; margin-top: 28px; padding: 16px; }
+
+/* ── Layout ──────────────────────────────────────────────────── */
+.page-outer { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
+.page-flex  { display: flex; gap: 24px; align-items: flex-start; padding: 28px 0 60px; }
+.toc-col    { width: 176px; flex-shrink: 0; position: sticky; top: 16px; max-height: calc(100vh - 32px); overflow-y: auto; }
+.main-col   { flex: 1; min-width: 0; }
+
+/* ── Desktop TOC ─────────────────────────────────────────────── */
+.toc-box    { background: white; border-radius: 8px; border: 1px solid #d8dde8; padding: 14px 12px; box-shadow: 0 2px 8px rgba(0,0,0,.05); }
+.toc-ttl    { font-size: .72em; font-weight: 700; color: #0d2137; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 8px; padding-bottom: 6px; border-bottom: 1px solid #eef0f5; }
+.toc-list   { list-style: none; padding: 0; margin: 0; }
+.toc-list a { display: block; padding: 5px 8px; font-size: .8em; color: #5a6a7a; text-decoration: none; border-left: 2px solid transparent; border-radius: 0 3px 3px 0; transition: all .15s; line-height: 1.4; }
+.toc-list a:hover, .toc-list a.tac { color: #0d2137; border-left-color: #c89b32; font-weight: 600; background: #f5f7fb; }
+
+/* ── Mobile TOC ──────────────────────────────────────────────── */
+.toc-mob  { display: none; position: sticky; top: 0; z-index: 50; background: white; border-bottom: 2px solid #c89b32; overflow-x: auto; scrollbar-width: none; }
+.toc-mob::-webkit-scrollbar { display: none; }
+.toc-mob ul { display: flex; list-style: none; padding: 0 12px; margin: 0; white-space: nowrap; }
+.toc-mob a  { display: inline-block; padding: 9px 14px; font-size: .8em; color: #5a6a7a; text-decoration: none; border-bottom: 2px solid transparent; transition: all .15s; }
+.toc-mob a:hover, .toc-mob a.tac { color: #0d2137; border-bottom-color: #c89b32; font-weight: 600; }
+
+/* ── Stock cards ─────────────────────────────────────────────── */
+.stock-card { border: 1px solid #d8dde8; border-radius: 6px; margin: 14px 0; overflow: hidden; }
+.stock-card > summary { list-style: none; display: flex; align-items: center; flex-wrap: wrap; gap: 8px; padding: 11px 16px; background: #f5f7fb; cursor: pointer; user-select: none; transition: background .15s; }
+.stock-card > summary::-webkit-details-marker { display: none; }
+.stock-card > summary:hover { background: #eef2f7; }
+.stock-card[open] > summary { background: #0d2137; }
+.stock-card[open] .sc-code { color: #c89b32; }
+.stock-card[open] .sc-name { color: white; }
+.stock-card[open] .sc-theme { color: #8ab0cc; background: rgba(255,255,255,.08); }
+.stock-card[open] .sc-chev { transform: rotate(180deg); color: #c89b32; }
+.sc-code  { font-weight: 700; color: #0f3460; font-size: .86em; font-family: monospace; }
+.sc-name  { font-weight: 600; color: #1a1a2e; font-size: .95em; }
+.sc-theme { font-size: .74em; color: #5a6a7a; background: #e8edf5; padding: 2px 9px; border-radius: 10px; }
+.sc-right { margin-left: auto; display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+.sc-rtxt  { font-size: .8em; font-weight: 700; }
+.sc-bars  { display: flex; gap: 2px; align-items: center; }
+.cb-dot   { display: inline-block; width: 9px; height: 9px; border-radius: 2px; }
+.sc-chev  { font-size: .65em; color: #8a9ab5; transition: transform .2s; margin-left: 4px; }
+.sc-body  { padding: 16px 20px; background: white; border-top: 1px solid #e8eaf0; }
+.sc-body ul { padding-left: 0; list-style: none; margin: 0; }
+.sc-body li { padding: 6px 0; border-bottom: 1px solid #f5f7fb; font-size: .9em; color: #2c2c3e; display: flex; flex-wrap: wrap; gap: 4px; }
+.sc-body li:last-child { border-bottom: none; }
+.sc-body li strong { color: #0d2137; min-width: 88px; flex-shrink: 0; }
+
+/* ── Stock technicals (close + MA sparkline) ─────────────────── */
+.sc-tech  { margin: 0 0 14px; padding: 10px 12px; background: #fafbfd; border: 1px solid #e8eaf0; border-radius: 6px; }
+.sct-row  { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-size: .86em; margin-bottom: 6px; }
+.sct-px   { font-weight: 700; color: #0d2137; }
+.sct-tv   { color: #5a6a7a; }
+.sct-sig  { margin-left: auto; color: #fff; font-weight: 700; font-size: .78em; padding: 2px 10px; border-radius: 10px; }
+.sct-svg  { width: 100%; height: 70px; display: block; background: #fff; border: 1px solid #eef0f5; border-radius: 4px; }
+.sct-ma   { display: flex; flex-wrap: wrap; gap: 14px; font-size: .78em; font-weight: 700; margin-top: 5px; }
+.sct-na   { color: #999; font-size: .85em; text-align: center; }
+
+/* ── Market trend chart (近期趨勢回顧) ───────────────────────── */
+.trend-chart { margin: 6px 0 18px; }
+.tc-title { font-size: .82em; font-weight: 700; color: #0d2137; margin-bottom: 6px; }
+.tr-svg { width: 100%; height: auto; display: block; background: #fff; border: 1px solid #eef0f5; border-radius: 6px; }
+
+/* ── Holdings bar chart (report body) ───────────────────────── */
+.hc-chart { margin: 12px 0 20px; }
+.hc-row   { display: grid; grid-template-columns: 160px 1fr; gap: 10px; align-items: center; padding: 5px 0; border-bottom: 1px solid #f0f3f8; }
+.hc-row:last-child { border-bottom: none; }
+.hc-name  { display: block; font-weight: 700; font-size: .86em; color: #0f3460; }
+.hc-theme { display: block; font-size: .72em; color: #7a9ab5; margin-top: 1px; }
+.hc-track { position: relative; background: #f0f3f8; border-radius: 3px; height: 24px; }
+.hc-fill  { height: 100%; background: linear-gradient(90deg, #0d2137, #1e4a6e); border-radius: 3px; }
+.hc-lbl   { position: absolute; right: 8px; top: 50%; transform: translateY(-50%); font-weight: 700; font-size: .82em; color: #0d2137; }
+
+/* ── Summary card holdings bar chart ────────────────────────── */
+.shc-row   { display: flex; align-items: center; gap: 8px; padding: 3px 0; }
+.shc-name  { font-size: .82em; font-weight: 700; color: #0f3460; width: 96px; flex-shrink: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.shc-track { flex: 1; background: #e8edf5; border-radius: 3px; height: 16px; position: relative; }
+.shc-fill  { height: 100%; background: linear-gradient(90deg, #0d2137, #1e4a6e); border-radius: 3px; }
+.shc-pct   { position: absolute; right: 6px; top: 50%; transform: translateY(-50%); font-size: .72em; font-weight: 700; color: #0d2137; }
+
+/* ── Responsive ──────────────────────────────────────────────── */
+@media (max-width: 900px) {
+  .toc-col { display: none; }
+  .toc-mob { display: block; }
+  .page-flex { padding: 20px 0 40px; }
+}
+@media (max-width: 620px) {
+  .summary-grid { grid-template-columns: 1fr; }
+  .summary-section { border-right: none; padding: 14px 13px; }
+  .summary-header { padding: 11px 13px; }
+  .page-outer { padding: 0 7px; }
+  .container { padding: 18px 8px 40px; }
+  .report-content { padding: 16px 13px; }
+  .report-content h1 { margin-left: -13px; margin-right: -13px; }
+  .sc-body { padding: 14px 13px; }
+  .sc-tech { padding: 10px 10px; }
+  .hc-row { grid-template-columns: 1fr; }
+  .sc-body li { flex-direction: column; }
+  .sc-body li strong { min-width: auto; }
+}
+</style>
+</head>
+<body>
+<div class="cover"><div class="cover-inner">
+  <h1>股癌 Podcast</h1>
+  <div class="cover-subtitle">AI 深度投資研報</div>
+  <div class="cover-ep">EP724 | 🌧️</div>
+  <div class="cover-date">2026-12-19</div>
+  <div class="cover-disclaimer">本報告由人工智慧模型輔助生成，內容僅供參考，不構成任何投資建議或邀約。<br>投資有風險，入市前請獨立評估，自行承擔決策責任。</div>
+</div></div>
+<nav class="toc-mob"><ul id="toc-m"></ul></nav>
+<div class="page-outer"><div class="page-flex">
+  <aside class="toc-col">
+    <div class="toc-box">
+      <div class="toc-ttl">目錄</div>
+      <ul class="toc-list" id="toc-d"></ul>
+    </div>
+  </aside>
+  <div class="main-col">
+    <div class="container">
+<div class="summary-card">
+  <div class="summary-header"><span class="summary-title">本集快覽</span><span class="badge badge-neutral">大盤：牛熊拉鋸</span></div>
+  <div class="summary-grid">
+    <div class="summary-section signals-section"><h4>三大核心訊號</h4><ol><li>資金由賣鏟子轉向AI應用與資安</li><li>資安平台化與PQC換機需求升溫</li><li>題材行情仍強，但全面噴射難重現</li></ol></div>
+    <div class="summary-section stocks-section"><h4>點名個股</h4><table class="summary-table"><thead><tr><th>代號</th><th>名稱</th><th>評級</th></tr></thead><tbody><tr><td class="code">[AVGO]</td><td>博通</td><td style="color:#1a9e8f;font-weight:700">持續關注&nbsp;<span style="display:inline-flex;gap:1px;vertical-align:middle"><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#1a9e8f;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#1a9e8f;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#1a9e8f;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#1a9e8f;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#dde2ea;margin:0 1px"></span></span></td></tr><tr><td class="code">[TSM]</td><td>台積電</td><td style="color:#b8860b;font-weight:700">認同前景&nbsp;<span style="display:inline-flex;gap:1px;vertical-align:middle"><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span></span></td></tr><tr><td class="code">[PANW]</td><td>Palo Alto Networks</td><td style="color:#b8860b;font-weight:700">認同前景&nbsp;<span style="display:inline-flex;gap:1px;vertical-align:middle"><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span></span></td></tr><tr><td class="code">[CRWD]</td><td>CrowdStrike</td><td style="color:#b8860b;font-weight:700">認同前景&nbsp;<span style="display:inline-flex;gap:1px;vertical-align:middle"><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span></span></td></tr><tr><td class="code">[NET]</td><td>Cloudflare</td><td style="color:#b8860b;font-weight:700">認同前景&nbsp;<span style="display:inline-flex;gap:1px;vertical-align:middle"><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span></span></td></tr><tr><td class="code">[OKTA]</td><td>Okta</td><td style="color:#b8860b;font-weight:700">認同前景&nbsp;<span style="display:inline-flex;gap:1px;vertical-align:middle"><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span></span></td></tr><tr><td class="code">[FTNT]</td><td>Fortinet</td><td style="color:#1a9e8f;font-weight:700">持續關注&nbsp;<span style="display:inline-flex;gap:1px;vertical-align:middle"><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#1a9e8f;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#1a9e8f;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#1a9e8f;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#1a9e8f;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#dde2ea;margin:0 1px"></span></span></td></tr><tr><td class="code">[ZS]</td><td>Zscaler</td><td style="color:#b8860b;font-weight:700">認同前景&nbsp;<span style="display:inline-flex;gap:1px;vertical-align:middle"><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span></span></td></tr><tr><td class="code">[JPM]</td><td>JPMorgan Chase</td><td style="color:#1a9e8f;font-weight:700">持續關注&nbsp;<span style="display:inline-flex;gap:1px;vertical-align:middle"><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#1a9e8f;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#1a9e8f;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#1a9e8f;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#1a9e8f;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#dde2ea;margin:0 1px"></span></span></td></tr><tr><td class="code">[ANET]</td><td>Arista Networks</td><td style="color:#b8860b;font-weight:700">認同前景&nbsp;<span style="display:inline-flex;gap:1px;vertical-align:middle"><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span></span></td></tr><tr><td class="code">[APP]</td><td>AppLovin</td><td style="color:#b8860b;font-weight:700">認同前景&nbsp;<span style="display:inline-flex;gap:1px;vertical-align:middle"><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span></span></td></tr><tr><td class="code">[PLTR]</td><td>Palantir</td><td style="color:#b8860b;font-weight:700">認同前景&nbsp;<span style="display:inline-flex;gap:1px;vertical-align:middle"><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#b8860b;margin:0 1px"></span></span></td></tr><tr><td class="code">[INTC]</td><td>Intel</td><td style="color:#7f8c8d;font-weight:700">背景提及&nbsp;<span style="display:inline-flex;gap:1px;vertical-align:middle"><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#7f8c8d;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#7f8c8d;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#dde2ea;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#dde2ea;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#dde2ea;margin:0 1px"></span></span></td></tr><tr><td class="code">[AMD]</td><td>Advanced Micro Devices</td><td style="color:#7f8c8d;font-weight:700">背景提及&nbsp;<span style="display:inline-flex;gap:1px;vertical-align:middle"><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#7f8c8d;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#7f8c8d;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#dde2ea;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#dde2ea;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#dde2ea;margin:0 1px"></span></span></td></tr><tr><td class="code">[GOOG]</td><td>Alphabet</td><td style="color:#7f8c8d;font-weight:700">背景提及&nbsp;<span style="display:inline-flex;gap:1px;vertical-align:middle"><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#7f8c8d;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#7f8c8d;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#dde2ea;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#dde2ea;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#dde2ea;margin:0 1px"></span></span></td></tr><tr><td class="code">[000063]</td><td>中興通訊</td><td style="color:#7f8c8d;font-weight:700">背景提及&nbsp;<span style="display:inline-flex;gap:1px;vertical-align:middle"><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#7f8c8d;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#7f8c8d;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#dde2ea;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#dde2ea;margin:0 1px"></span><span style="display:inline-block;width:6px;height:6px;border-radius:1px;background:#dde2ea;margin:0 1px"></span></span></td></tr></tbody></table></div>
+    <div class="summary-section holdings-section"><h4>核心持股建議</h4><div><div class="shc-row"><span class="shc-name" title="TSM 台積電">TSM 台積電</span><div class="shc-track"><div class="shc-fill" style="width:20%"></div><span class="shc-pct">20%</span></div></div><div class="shc-row"><span class="shc-name" title="PANW Palo Alto Networks">PANW Palo Alto Networks</span><div class="shc-track"><div class="shc-fill" style="width:15%"></div><span class="shc-pct">15%</span></div></div><div class="shc-row"><span class="shc-name" title="CRWD CrowdStrike">CRWD CrowdStrike</span><div class="shc-track"><div class="shc-fill" style="width:15%"></div><span class="shc-pct">15%</span></div></div><div class="shc-row"><span class="shc-name" title="NET Cloudflare">NET Cloudflare</span><div class="shc-track"><div class="shc-fill" style="width:10%"></div><span class="shc-pct">10%</span></div></div><div class="shc-row"><span class="shc-name" title="AVGO 博通">AVGO 博通</span><div class="shc-track"><div class="shc-fill" style="width:10%"></div><span class="shc-pct">10%</span></div></div></div></div>
+    <div class="summary-section risks-section"><h4>主要風險</h4><ul><li>最大尾部風險：最大尾部風險是AI資本支出觸頂、泡沫開始實質破裂，並伴隨企業獲利預估下修。若發生，AVGO、ANET、APP、PLTR、NET等高AI曝險或高估值標的可能出現超過20%的快速修正；資安雖具剛性需求，也難完全避開估值壓縮。</li><li>短期擾動因素：- 美國新增出口管制實體清單，台灣供應鏈可能面臨調查、出貨遞延與現金流壓力。</li><li>本次分析盲點：- 主持人刻意避免完整點名小型股，許多台灣供應鏈只能依產業方向推論，並非他的直接推薦。</li></ul></div>
+  </div>
+</div>
+<div class="report-content" id="report"><h1>近期趨勢回顧（近 4 集：EP721–EP724）</h1>
+<div class="trend-chart"><div class="tc-title">主持人多空判斷（短期）走勢</div><svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" class="tr-svg" role="img" aria-label="主持人多空短期判斷走勢"><rect x="118" y="26" width="387" height="85.0" fill="#1e8449" opacity="0.05"/><rect x="118" y="111.0" width="387" height="85.0" fill="#c0392b" opacity="0.05"/><line x1="118" y1="26.0" x2="505" y2="26.0" stroke="#e3e8ef" stroke-width="1"/><text x="106" y="30.0" text-anchor="end" font-size="12.5" font-weight="700" fill="#1e8449">強牛</text><line x1="118" y1="68.5" x2="505" y2="68.5" stroke="#e3e8ef" stroke-width="1"/><text x="106" y="72.5" text-anchor="end" font-size="12.5" font-weight="700" fill="#27ae60">牛中帶熊</text><line x1="118" y1="111.0" x2="505" y2="111.0" stroke="#c8b26a" stroke-width="1" stroke-dasharray="4 4"/><text x="106" y="115.0" text-anchor="end" font-size="12.5" font-weight="700" fill="#7f8c8d">牛熊拉鋸</text><line x1="118" y1="153.5" x2="505" y2="153.5" stroke="#e3e8ef" stroke-width="1"/><text x="106" y="157.5" text-anchor="end" font-size="12.5" font-weight="700" fill="#e67e22">熊中帶牛</text><line x1="118" y1="196.0" x2="505" y2="196.0" stroke="#e3e8ef" stroke-width="1"/><text x="106" y="200.0" text-anchor="end" font-size="12.5" font-weight="700" fill="#c0392b">強熊</text><polyline points="118.0,153.5 247.0,153.5 376.0,153.5 505.0,111.0" fill="none" stroke="#0d2137" stroke-width="2.5" stroke-linejoin="round"/><circle cx="118.0" cy="153.5" r="5.5" fill="#e67e22" stroke="#fff" stroke-width="2"/><text x="118.0" y="218" text-anchor="middle" font-size="12" fill="#5a6a7a" font-weight="400">EP721</text><circle cx="247.0" cy="153.5" r="5.5" fill="#e67e22" stroke="#fff" stroke-width="2"/><text x="247.0" y="218" text-anchor="middle" font-size="12" fill="#5a6a7a" font-weight="400">EP722</text><circle cx="376.0" cy="153.5" r="5.5" fill="#e67e22" stroke="#fff" stroke-width="2"/><text x="376.0" y="218" text-anchor="middle" font-size="12" fill="#5a6a7a" font-weight="400">EP723</text><circle cx="505.0" cy="111.0" r="7" fill="#7f8c8d" stroke="#fff" stroke-width="2"/><text x="505.0" y="218" text-anchor="middle" font-size="12" fill="#5a6a7a" font-weight="700">EP724</text></svg></div>
+<p><strong>趨勢研判（AI）</strong></p>
+<p>綜合近 4 集研判，AI 長線信念未變，但主線已由 NVIDIA、博通、台積電及伺服器 ODM 等「賣鏟子」，逐步轉向亞馬遜、軟體與資安等「用鏟子」；老 AI 因修單、Neo Cloud 融資、現金流與估值壓力降溫，惟獲利未失者仍可能被錯殺。資安則從台股 IPC 輪動，進一步發酵至平台化、Zero Trust 與 PQC，PANW、CRWD、Cloudflare 等成為新焦點。早期技嘉貨流、ODM 模式拆解及零組件修單討論後段淡出，但風險尚未證偽。多空上，前三集皆為「熊中帶牛」，EP724 轉為拉鋸；惟降至中性亦受出國結帳影響，較像收斂風險、等待反彈，而非明確翻多。</p>
+<h1>本集摘要</h1>
+<p>本集三大核心訊號：<br />
+1. 資金由賣鏟子轉向AI應用與資安<br />
+2. 資安平台化與PQC換機需求升溫<br />
+3. 題材行情仍強，但全面噴射難重現</p>
+<h1>一、市場環境與主持人核心觀點</h1>
+<p><strong>多空研判：</strong><br />
+短期：[牛熊拉鋸] 主持人已提前降低部位至「非常 neutral」，認為下半年雖有劇烈修正，但不少跌深標的可能已到「stupid cheap」，仍須辨別便宜究竟是錯殺，還是提前反映獲利下修。<br />
+長期：[牛中帶熊] 主持人認為AI若仍為真、泡沫尚未破裂，跌深且營收獲利不會消失的公司仍有修復機會；但真正足以讓多數投資人虧損的股災，未來一定會遇到。</p>
+<p><strong>資金輪動方向：</strong></p>
+<ul>
+<li>資金已明顯由「賣鏟子」轉往「用鏟子」，包括AI軟體、資安、衛星運算與可能的機器人應用。</li>
+<li>傳統老AI、老設備與部分硬體供應鏈退潮且跌幅很深，但主持人沒有全面放棄，仍布局部分估值合理、實際用量與滲透率持續提高的公司。</li>
+<li>資安成為近期最明確的強勢題材，市場焦點由單點防護轉向一站式平台、Zero Trust、端點管理及PQC換機。</li>
+<li>機器人開始出現資金表態，但主持人仍打問號，認為可能像早期AI伺服器供應鏈一樣提前多年反映，也可能只是遠期想像。</li>
+<li>生技醫療的AI應用具邏輯，但主持人坦言不熟，無法確認實際商業化是否如市場想像。</li>
+</ul>
+<p><strong>整體操作哲學：</strong></p>
+<ul>
+<li>主持人因即將出國，已提前結帳並將部位降到非常中性，不代表全面看空，而是主動降低操作強度。</li>
+<li>題材願意漲就是好事，真正要檢討的是自己是否在最高點追價，而非回檔後責怪標的「殺人」。</li>
+<li>選股重點不是只看便宜，而是確認營收與獲利不會消失、訂單不易取消，且需求來自實際用量與滲透率提升，而非單純漲價或缺貨。</li>
+<li>對已大幅修正的老AI、老設備不必全盤悲觀，但資金不宜過度集中。</li>
+<li>純題材若看不到後續營收與獲利，通常只能走短線；真正的大趨勢則可能持續擴散到周邊標的。</li>
+<li>主持人強調謙遜與風險辨識，承認投資績效中有很大部分可能來自時代與運氣，不能把順風誤認為純粹能力。</li>
+</ul>
+<p><strong>本集最重要的產業主軸：</strong></p>
+<ol>
+<li><strong>資安平台化：</strong> AI與駭客可同時掃描並攻擊多個漏洞，過去企業拼裝不同資安工具的做法可能失效，因此一站式平台、端點管理、Zero Trust、Token控管及異常監測的重要性提升。</li>
+<li><strong>PQC與硬體換機：</strong> 後量子密碼不一定需要神奇的新硬體，許多較新設備可透過軟體更新完成初步防護；真正的商機來自老舊設備無法更新，因而被迫升級網通、伺服器與端點裝置。</li>
+</ol>
+<h1>二、主持人點名個股</h1>
+<h3>AVGO 博通</h3>
+<ul>
+<li><strong>主持人態度：</strong> [持續關注]。<br />
+  評級依據：主持人坦言自己「滿手博通」，但也指出博通等未表態持股拖累了7月以後的美股績效，未直接給出後續看多定論。</li>
+<li><strong>產業主題：</strong> AI半導體／ASIC／老AI</li>
+<li><strong>主持人核心論述：</strong> 博通被用來說明今年下半年持股配置的落差：即使有壓到軟體與資安，過多資金停留在沒有表態的標的，仍會拖累績效。這比較像持倉揭露與事後檢討，不是重新推薦。</li>
+<li><strong>新聞佐證：</strong> 「分析師看好博通 估兩大AI客戶持續大舉支出」— tw.stock.yahoo.com</li>
+<li><strong>現況評估（AI研判）：</strong> 綜合主持人觀點與近期市場新聞研判，[震盪整理等待]，AI客戶支出仍提供基本面支撐，但資金偏好已部分轉往軟體與資安，評價修復需要訂單及營收再度驗證。</li>
+<li><strong>操作參考（AI推論）：</strong> 基於以上分析推論，非主持人直接建議，可等待整理後確認AI ASIC成長及主要客戶資本支出未轉弱，再分批布局，避免因主持人持有便直接跟單。</li>
+</ul>
+<h3>TSM 台積電</h3>
+<ul>
+<li><strong>主持人態度：</strong> [認同前景]。<br />
+  評級依據：主持人以2022年為例，指出台積電即使預期EPS小幅下修，也曾跌到近乎腰斬，之後仍「暴力地全部漲回去」。</li>
+<li><strong>產業主題：</strong> 先進製程／AI晶片／景氣循環</li>
+<li><strong>主持人核心論述：</strong> 市場修正時，獲利預估小幅下降可能造成股價過度反應；若長期需求沒有消失，投資人可能只需度過短期低谷。這是歷史循環舉例，不代表主持人斷言本次一定重演。</li>
+<li><strong>新聞佐證：</strong> 「台積電跌破2000元是買點？外媒估3情境上漲空間：2030年股價翻倍也不意外」— tw.stock.yahoo.com</li>
+<li><strong>現況評估（AI研判）：</strong> 綜合主持人觀點與近期市場新聞研判，[震盪整理等待]，長期AI與先進製程邏輯仍在，但台積電ADR逆勢走弱且市場波動大，短線未必立即完成估值修復。</li>
+<li><strong>操作參考（AI推論）：</strong> 基於以上分析推論，非主持人直接建議，適合以分批方式建立核心部位，並用實際產能利用率、先進製程需求與獲利預估變化檢驗是否屬於錯殺。</li>
+</ul>
+<h3>PANW Palo Alto Networks</h3>
+<ul>
+<li><strong>主持人態度：</strong> [認同前景]。<br />
+  評級依據：主持人認為AI可一次攻擊大量漏洞，使Palo Alto Networks等一站式平台在趨勢下「很有優勢」。</li>
+<li><strong>產業主題：</strong> 資安平台化／Zero Trust／AI對抗AI</li>
+<li><strong>主持人核心論述：</strong> 企業過去以插件拼裝不同防護工具，容易留下跨系統漏洞。整合式平台可涵蓋端點、網路、雲端與權限管理，也能在事故發生後集中追蹤與修補，因此可能取得更多預算與溢價。</li>
+<li><strong>新聞佐證：</strong> 「Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA」— marketwatch.com</li>
+<li><strong>現況評估（AI研判）：</strong> 綜合主持人觀點與近期市場新聞研判，[趨勢發酵中]，資安事故與AI攻擊同步增加，平台整合邏輯明確，但強勢題材仍可能伴隨估值震盪。</li>
+<li><strong>操作參考（AI推論）：</strong> 基於以上分析推論，非主持人直接建議，可優先觀察平台化交叉銷售、剩餘履約義務及大型企業客戶成長，避免在事件刺激後一次追高。</li>
+</ul>
+<h3>CRWD CrowdStrike</h3>
+<ul>
+<li><strong>主持人態度：</strong> [認同前景]。<br />
+  評級依據：主持人將CrowdStrike列為一站式資安平台的潛在優勢者，並認為端點設備必須被全面納管。</li>
+<li><strong>產業主題：</strong> 端點資安／AI威脅調查／平台整合</li>
+<li><strong>主持人核心論述：</strong> 近期事件顯示，員工电脑、开发工具与Token都可能成为入口；无论使用Mac、Windows或Linux，都需要纳入监控。CrowdStrike所处的端点检测及响应领域，正对应这一需求。</li>
+<li><strong>新聞佐證：</strong> 「CrowdStrike串接模型脈絡協定 開放AI助理直接調查資安威脅」— tw.stock.yahoo.com</li>
+<li><strong>現況評估（AI研判）：</strong> 綜合主持人觀點與近期市場新聞研判，[趨勢發酵中]，AI助理直接調查威脅強化產品效率，但資安平台競爭及估值仍需同步考量。</li>
+<li><strong>操作參考（AI推論）：</strong> 基於以上分析推論，非主持人直接建議，可等待回檔分批切入，並追蹤訂閱成長、模組滲透率與AI功能能否轉化為額外營收。</li>
+</ul>
+<h3>NET Cloudflare</h3>
+<ul>
+<li><strong>主持人態度：</strong> [認同前景]。<br />
+  評級依據：主持人認為Cloudflare在一站式平台與Zero Trust趨勢下可能具優勢，並完全認同其屬於較快將AI使用量轉成營收的美股方向。</li>
+<li><strong>產業主題：</strong> Zero Trust／雲端資安／AI應用</li>
+<li><strong>主持人核心論述：</strong> Zero Trust等於替企業內部每一道門加上嚴格門禁，即使攻擊者進入某個角落，也無法橫向移動。Cloudflare兼具網路與安全服務，有機會承接企業整合需求。</li>
+<li><strong>新聞佐證：</strong> 「Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why」— search.cnbc.com</li>
+<li><strong>現況評估（AI研判）：</strong> 綜合主持人觀點與近期市場新聞研判，[趨勢發酵中]，Zero Trust與AI流量具雙重題材，但市場預期較高，仍須由大型客戶與付費滲透驗證。</li>
+<li><strong>操作參考（AI推論）：</strong> 基於以上分析推論，非主持人直接建議，以營收加速及大型客戶淨增加作為確認訊號，較適合回檔布局而非題材急漲時追價。</li>
+</ul>
+<h3>OKTA Okta</h3>
+<ul>
+<li><strong>主持人態度：</strong> [認同前景]。<br />
+  評級依據：主持人將Okta列入可能受惠於一站式資安趨勢的平台公司。</li>
+<li><strong>產業主題：</strong> 身分驗證／權限管理／Zero Trust</li>
+<li><strong>主持人核心論述：</strong> 傳統2FA或MFA主要防止帳密被人竊取，但如果Token被整套複製，既有驗證可能失效。未來通行證可能需一次性使用、綁定原設備，並提高每次存取的驗證強度。</li>
+<li><strong>新聞佐證：</strong> 「‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?」— marketwatch.com</li>
+<li><strong>現況評估（AI研判）：</strong> 綜合主持人觀點與近期市場新聞研判，[趨勢發酵中]，AI代理擴大身分與權限風險，身分治理需求提高，但公司仍須證明能在大型平台競爭下維持成長。</li>
+<li><strong>操作參考（AI推論）：</strong> 基於以上分析推論，非主持人直接建議，可關注企業客戶續約、身分治理產品滲透率及自由現金流，採確認基本面後分批布局。</li>
+</ul>
+<h3>FTNT Fortinet</h3>
+<ul>
+<li><strong>主持人態度：</strong> [持續關注]。<br />
+  評級依據：主持人注意到Fortinet開始垂直整合，並為一站式服務部署雲端或地端算力。</li>
+<li><strong>產業主題：</strong> 網路安全／資安硬體／平台整合</li>
+<li><strong>主持人核心論述：</strong> 資安公司不再只賣單一設備，而是朝垂直整合、雲地混合及完整解決方案發展。Fortinet的硬體與網路安全基礎，使其具備轉向平台化的條件，但主持人未直接給出強烈看多結論。</li>
+<li><strong>新聞佐證：</strong> 「Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA」— marketwatch.com</li>
+<li><strong>現況評估（AI研判）：</strong> 綜合主持人觀點與近期市場新聞研判，[趨勢發酵中]，平台整合與硬體換機均有助益，但實際效益仍取決於企業支出及服務收入占比。</li>
+<li><strong>操作參考（AI推論）：</strong> 基於以上分析推論，非主持人直接建議，可觀察產品營收恢复、訂閱服務成長及平台整合进度，再决定是否提高配置。</li>
+</ul>
+<h3>ZS Zscaler</h3>
+<ul>
+<li><strong>主持人態度：</strong> [認同前景]。<br />
+  評級依據：主持人直接將Zscaler列為Zero Trust市場的重要參與者，認為這波需求有機會被重新注意。</li>
+<li><strong>產業主題：</strong> Zero Trust／雲端存取安全</li>
+<li><strong>主持人核心論述：</strong> 攻擊者進入單一端點後，不應自然取得跨區移動權限；Zscaler所代表的Zero Trust架構，正是將每次連線與存取重新驗證，限制內部橫向擴散。</li>
+<li><strong>新聞佐證：</strong> 「Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why」— search.cnbc.com</li>
+<li><strong>現況評估（AI研判）：</strong> 綜合主持人觀點與近期市場新聞研判，[趨勢發酵中]，架構需求明確，但市場競爭激烈，仍需觀察大型平台整合是否壓縮獨立廠商空間。</li>
+<li><strong>操作參考（AI推論）：</strong> 基於以上分析推論，非主持人直接建議，可將大型企業合約、剩餘履約義務及淨留存率作為進場依據，避免僅因併購傳聞交易。</li>
+</ul>
+<h3>JPM JPMorgan Chase</h3>
+<ul>
+<li><strong>主持人態度：</strong> [持續關注]。<br />
+  評級依據：主持人引用Jamie Dimon相關說法，指出金融業可能把PQC導入時程由2030年後提前至2027年。</li>
+<li><strong>產業主題：</strong> 金融資安／PQC／AI代理</li>
+<li><strong>主持人核心論述：</strong> 大型金融機構提前導入PQC，是資安升級與設備換代可能加速的訊號；但主持人也特別除魅，強調許多較新硬體可透過軟體更新，不代表所有設備都要全面替換。</li>
+<li><strong>新聞佐證：</strong> 「JPMorgan's bankers for the ultra rich are getting a small army of AI agents」— search.cnbc.com</li>
+<li><strong>現況評估（AI研判）：</strong> 綜合主持人觀點與近期市場新聞研判，[趨勢發酵中]，AI代理提高金融服務效率，也同步增加權限及資安需求；銀行股本身仍受利率与信用周期影响。</li>
+<li><strong>操作參考（AI推論）：</strong> 基於以上分析推論，非主持人直接建議，若以JPM作配置，应把PQC视为风险管理与效率投资，而非短期获利主轴，并同步追踪信用成本。</li>
+</ul>
+<h3>ANET Arista Networks</h3>
+<ul>
+<li><strong>主持人態度：</strong> [認同前景]。<br />
+  評級依據：聽眾將ANET列入可快速把AI使用量轉成營收的美股方向，主持人表示對前兩點「完全認同」，也是自己正在看的東西。</li>
+<li><strong>產業主題：</strong> AI網路／資料中心交換器</li>
+<li><strong>主持人核心論述：</strong> 主持人未單獨拆解ANET，但認同AI應用與網路流量可較快形成營收。其態度屬於對整組「用鏟子」標的邏輯的肯定，不宜延伸成個別財測。</li>
+<li><strong>新聞佐證：</strong> 本期新聞暫無直接佐證</li>
+<li><strong>現況評估（AI研判）：</strong> 綜合主持人觀點與近期市場新聞研判，[趨勢發酵中]，AI資料中心網路需求仍具支撐，但其本質仍帶有基礎設施属性，并非纯软件应用。</li>
+<li><strong>操作參考（AI推論）：</strong> 基於以上分析推論，非主持人直接建議，可觀察AI後端網路出貨、主要雲端客戶集中度與毛利率，等訂單趨勢確認後分批進場。</li>
+</ul>
+<h3>APP AppLovin</h3>
+<ul>
+<li><strong>主持人態度：</strong> [認同前景]。<br />
+  評級依據：主持人完全認同聽眾所列、可較快把AI能力轉為營收的美股軟體方向。</li>
+<li><strong>產業主題：</strong> AI廣告科技／應用變現</li>
+<li><strong>主持人核心論述：</strong> 主持人未逐一分析AppLovin，而是認同「用鏟子」企業必須能把AI能力轉為營收與獲利。若只停留在題材、看不到商業化，行情通常很短。</li>
+<li><strong>新聞佐證：</strong> 本期新聞暫無直接佐證</li>
+<li><strong>現況評估（AI研判）：</strong> 綜合主持人觀點與近期市場新聞研判，[過熱慎追]，AI廣告變現符合主持人要求的營收驗證，但高成長預期也會放大財報不如預期時的波動。</li>
+<li><strong>操作參考（AI推論）：</strong> 基於以上分析推論，非主持人直接建議，应以广告平台收入、客户集中度及现金流验证成长，避免只凭AI标签追价。</li>
+</ul>
+<h3>PLTR Palantir</h3>
+<ul>
+<li><strong>主持人態度：</strong> [認同前景]。<br />
+  評級依據：主持人認同其屬於有機會快速將AI使用轉成營收的應用端方向。</li>
+<li><strong>產業主題：</strong> 企業AI平台／政府與商業資料分析</li>
+<li><strong>主持人核心論述：</strong> 主持人的核心標準是題材後方必須接得上營收與獲利。Palantir被放在可較快完成商業化的軟體組合中，但主持人沒有針對估值或個別訂單提出定論。</li>
+<li><strong>新聞佐證：</strong> 本期新聞暫無直接佐證</li>
+<li><strong>現況評估（AI研判）：</strong> 綜合主持人觀點與近期市場新聞研判，[過熱慎追]，企業AI落地符合「用鏟子」主線，但市場容易提前反映多年成長，估值風險不可忽略。</li>
+<li><strong>操作參考（AI推論）：</strong> 基於以上分析推論，非主持人直接建議，可等待大型合約、商業客戶成長與獲利兑现，采用小部位及分批方式参与。</li>
+</ul>
+<h3>INTC Intel</h3>
+<ul>
+<li><strong>主持人態度：</strong> [背景提及]。<br />
+  評級依據：主持人僅以較新一代Intel伺服器為例，說明PQC可透過既有硬體功能與軟體加強完成。</li>
+<li><strong>產業主題：</strong> 伺服器換機／PQC／企業端硬體</li>
+<li><strong>主持人核心論述：</strong> PQC不一定需要額外安裝神奇板卡；只要使用相對較新的Intel或AMD平台，可能已具備支援新式防護的基礎。真正換機需求主要落在過舊、無法更新的設備。</li>
+<li><strong>新聞佐證：</strong> 本期新聞暫無直接佐證</li>
+<li><strong>現況評估（AI研判）：</strong> 綜合主持人觀點與近期市場新聞研判，[低度關注尚未爆發]，PQC可能提供企業換機理由，但主持人並未將Intel直接列為主要受惠股。</li>
+<li><strong>操作參考（AI推論）：</strong> 基於以上分析推論，非主持人直接建議，需先確認企業伺服器換機是否真正带动市占、平均售价与获利改善，不宜只以PQC概念布局。</li>
+</ul>
+<h3>AMD Advanced Micro Devices</h3>
+<ul>
+<li><strong>主持人態度：</strong> [背景提及]。<br />
+  評級依據：主持人以較新一代AMD伺服器作為可透過硬體與軟體支援PQC防護的例子。</li>
+<li><strong>產業主題：</strong> 伺服器換機／PQC／AI運算</li>
+<li><strong>主持人核心論述：</strong> 新式企業伺服器具備較好的加密與軟體更新能力，因此老舊設備若無法套用安全更新，才會形成換代需求。主持人沒有據此直接推導AMD營收將大幅受惠。</li>
+<li><strong>新聞佐證：</strong> 「Micron shares crash 11% after sales outlook fails to impress investors; why are Nvidia, AMD and other AI stocks falling?」— livemint.com</li>
+<li><strong>現況評估（AI研判）：</strong> 綜合主持人觀點與近期市場新聞研判，[震盪整理等待]，AI與企業換機提供長期題材，但短線仍受AI族群估值及資本支出疑慮影響。</li>
+<li><strong>操作參考（AI推論）：</strong> 基於以上分析推論，非主持人直接建議，应以数据中心营收、市占与企业换机周期确认受惠程度，避免把所有资安支出直接等同于处理器需求。</li>
+</ul>
+<h3>GOOG Alphabet</h3>
+<ul>
+<li><strong>主持人態度：</strong> [背景提及]。<br />
+  評級依據：主持人以Google收購Wiz為例，說明雲端異常監控可在執行層面封鎖可疑行為。</li>
+<li><strong>產業主題：</strong> 雲端資安／AI平台</li>
+<li><strong>主持人核心論述：</strong> 資安不只靠公司治理與權限分離，也可透過程式持續監控雲端環境、辨識異常行為。主持人重點在Wiz代表的能力，並非直接評論Alphabet投資價值。</li>
+<li><strong>新聞佐證：</strong> 「Google Chat 整合 AI 代理 對話清單新增專區管理各類助理」— tw.stock.yahoo.com</li>
+<li><strong>現況評估（AI研判）：</strong> 綜合主持人觀點與近期市場新聞研判，[趨勢發酵中]，AI代理與雲端資安整合具有協同效果，但對Alphabet整體營收的影響仍小於廣告與雲端主業。</li>
+<li><strong>操作參考（AI推論）：</strong> 基於以上分析推論，非主持人直接建議，可把資安視為Google Cloud競爭力的加分項，仍應以雲端成長、AI成本與廣告變現作為主要評估依據。</li>
+</ul>
+<h3>000063 中興通訊</h3>
+<ul>
+<li><strong>主持人態度：</strong> [背景提及]。<br />
+  評級依據：主持人指出，若美國完全移除中國市場中的外部競爭者，反而可能讓中興等中國廠商取得加速發展機會。</li>
+<li><strong>產業主題：</strong> 中美科技管制／中國自主替代</li>
+<li><strong>主持人核心論述：</strong> 全面封鎖可能迫使中國廠商破釜沉舟，並在本土架構上持續往上疊加；若仍提供二、三線產品，反而可能保留依賴並延緩自主替代。主持人強調這是一場政策辯論，沒有判定哪一方必然正確。</li>
+<li><strong>新聞佐證：</strong> 「美增出口管制清單　專家：恐加劇零組件與伺服器代工廠出貨遞延」— tw.stock.yahoo.com</li>
+<li><strong>現況評估（AI研判）：</strong> 綜合主持人觀點與近期市場新聞研判，[低度關注尚未爆發]，自主替代是中長期邏輯，但出口限制、地緣政治與供應鏈取得能力均构成重大不确定性。</li>
+<li><strong>操作參考（AI推論）：</strong> 基於以上分析推論，非主持人直接建議，仅适合能承受政策风险者小比例观察，并应追踪国产零组件导入、资本支出与制裁变化。</li>
+</ul>
+<h1>三、延伸推論標的</h1>
+<h3>CSCO Cisco</h3>
+<ul>
+<li><strong>推論強度：</strong> [強關聯]<br />
+  推論依據：Cisco同時位於企業網路設備、Zero Trust與整合式資安平台，直接對應主持人提出的資安統包與老舊設備換機邏輯。</li>
+<li><strong>產業主題：</strong> 資安平台化／企業網通換機／PQC</li>
+<li><strong>受惠邏輯：</strong></li>
+<li><strong>觸發條件：</strong> AI攻擊擴大、PQC導入提前，以及舊設備無法透過軟體更新完成防護。</li>
+<li><strong>傳導機制：</strong> 企業更新交換器、路由器及安全設備，並增加訂閱式資安服務，可推升產品出貨與經常性收入。</li>
+<li><strong>公司定位：</strong> Cisco擁有大型企業網路設備基礎與既有客戶關係，較容易將網路、身分、端點及雲端防護整合銷售。</li>
+<li><strong>受惠時程：</strong> 以中長期6個月以上為主，因大型企業盤點設備、編列預算與完成替換需要時間。</li>
+<li><strong>新聞佐證：</strong> 「Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning」— cnbc.com</li>
+<li><strong>現況評估（AI研判）：</strong> 綜合主持人論述脈絡與近期市場新聞研判，Cisco的受惠路径相对完整，但换机能否转化为明显成长，仍取决于企业IT预算与平台整合执行力。</li>
+<li><strong>操作參考（AI推論）：</strong> 基於以上推論分析，非主持人直接建議，可觀察產品訂單轉正、資安年化經常性收入及大型企業換機訊號，再分批建立部位。</li>
+</ul>
+<h3>2345 智邦</h3>
+<ul>
+<li><strong>推論強度：</strong> [中關聯]<br />
+  推論依據：主持人認為PQC與AI資安可能帶動網通設備更新，智邦具交換器與資料中心網路設備供應鏈位置，但受惠未必直接來自一般企業端換機。</li>
+<li><strong>產業主題：</strong> 網通換機／AI交換器／資安硬體</li>
+<li><strong>受惠邏輯：</strong></li>
+<li><strong>觸發條件：</strong> 企業及資料中心提高網路設備效能與安全標準，較舊設備因無法更新而提前替換。</li>
+<li><strong>傳導機制：</strong> 交換器與網路設備升級可能增加高速產品出貨及高階產品占比，帶動營收與毛利結構。</li>
+<li><strong>公司定位：</strong> 智邦具備大型網路設備客户及高速交换器量产能力，可同时承接AI流量与设备升级需求。</li>
+<li><strong>受惠時程：</strong> 中長期6個月以上較合理，因PQC不會讓所有設備立即替換，需等待客戶實際開案與認證。</li>
+<li><strong>新聞佐證：</strong> 「PCB大廠股價跌到變注意股？ 董座沈慶芳：看好AI與光通訊前景」— tw.stock.yahoo.com</li>
+<li><strong>現況評估（AI研判）：</strong> 綜合主持人論述脈絡與近期市場新聞研判，AI網路需求較具能見度，PQC則屬額外選擇權，不宜把全部成長歸因於資安換機。</li>
+<li><strong>操作參考（AI推論）：</strong> 基於以上推論分析，非主持人直接建議，应等待高速交换器出货与客户资本支出确认，若股价已提前反映多年成长则降低追价幅度。</li>
+</ul>
+<h3>6285 啟碁</h3>
+<ul>
+<li><strong>推論強度：</strong> [強關聯]<br />
+  推論依據：主持人明確提到一般企業端、消費端Wi-Fi與小型網通設備可能因無法套用PQC安全更新而換代，與啟碁產品範圍高度相連。</li>
+<li><strong>產業主題：</strong> Wi-Fi換機／企業網通／PQC</li>
+<li><strong>受惠邏輯：</strong></li>
+<li><strong>觸發條件：</strong> 家庭及企業舊款Wi-Fi、路由器與端點設備無法支援較新安全標準。</li>
+<li><strong>傳導機制：</strong> Wi-Fi 7、後續Wi-Fi 8及新型企業網通設備換機，可增加新產品開案、出貨量與平均售價。</li>
+<li><strong>公司定位：</strong> 啟碁具寬頻、無線通訊及企業網通代工能力，產品線比單純AI交換器更貼近主持人所說的「一般網通小器材」。</li>
+<li><strong>受惠時程：</strong> 短期可能先有題材反應，實際營收較偏6個月以上，取決於品牌客戶換代與終端接受度。</li>
+<li><strong>新聞佐證：</strong> 「Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning」— cnbc.com</li>
+<li><strong>現況評估（AI研判）：</strong> 綜合主持人論述脈絡與近期市場新聞研判，換機邏輯具體，但PQC未必是消費者立即換機的主要理由，仍需由客戶訂單與產品組合驗證。</li>
+<li><strong>操作參考（AI推論）：</strong> 基於以上推論分析，非主持人直接建議，可追蹤Wi-Fi新世代產品占比、企業網通訂單與毛利率，確認換機不是只有題材而無實際出貨。</li>
+</ul>
+<h3>6690 安碁資訊</h3>
+<ul>
+<li><strong>推論強度：</strong> [中關聯]<br />
+  推論依據：主持人認為企業面對AI攻擊會傾向採購完整資安服務並支付額外溢價，安碁資訊具資安監控及託管服務定位。</li>
+<li><strong>產業主題：</strong> 資安服務／SOC監控／AI攻擊防禦</li>
+<li><strong>受惠邏輯：</strong></li>
+<li><strong>觸發條件：</strong> 社交工程、Token竊取與AI自動化攻擊增加，企業難以自行判斷應採購哪些工具。</li>
+<li><strong>傳導機制：</strong> 客戶將監控、事件應變與資安維運外包，可提高長約及經常性服務收入。</li>
+<li><strong>公司定位：</strong> 安碁資訊聚焦資安監控與服務，相較單一硬體商更貼近企業希望由統包業者承擔部分管理責任的需求。</li>
+<li><strong>受惠時程：</strong> 中長期6個月以上，因企業資安預算與標案通常需要較長決策週期。</li>
+<li><strong>新聞佐證：</strong> 「全球都瘋資安股　台股這17檔你買對了嗎？」— tw.stock.yahoo.com</li>
+<li><strong>現況評估（AI研判）：</strong> 綜合主持人論述脈絡與近期市場新聞研判，台灣資安服務需求可望成長，但公司規模、流動性與題材交易可能放大股價波動。</li>
+<li><strong>操作參考（AI推論）：</strong> 基於以上推論分析，非主持人直接建議，宜以標案取得、遞延收入及續約率作為確認，並因中小型股流動性限制控制單一部位。</li>
+</ul>
+<h1>四、整體投資策略</h1>
+<p><strong>大盤研判：</strong> [牛熊拉鋸] 主持人肯定全年題材接力與指數正報酬，但已主動將部位降至中性，並提醒真正的大型股災尚未必發生。</p>
+<p><strong>核心持股建議（3-5 檔）：</strong></p>
+<table>
+<thead>
+<tr>
+<th>標的</th>
+<th>產業主題</th>
+<th>建議比重</th>
+<th>操作策略</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TSM 台積電</td>
+<td>AI晶片／先進製程</td>
+<td>20%</td>
+<td>分批建立核心部位，以獲利預估與需求驗證錯殺程度</td>
+</tr>
+<tr>
+<td>PANW Palo Alto Networks</td>
+<td>資安平台化</td>
+<td>15%</td>
+<td>趨勢持有，急漲不追，觀察平台交叉銷售</td>
+</tr>
+<tr>
+<td>CRWD CrowdStrike</td>
+<td>端點資安</td>
+<td>15%</td>
+<td>回檔分批，追蹤模組滲透率與訂閱成長</td>
+</tr>
+<tr>
+<td>NET Cloudflare</td>
+<td>Zero Trust／AI應用</td>
+<td>10%</td>
+<td>控制估值風險，以大型客戶成長確認趨勢</td>
+</tr>
+<tr>
+<td>AVGO 博通</td>
+<td>AI ASIC</td>
+<td>10%</td>
+<td>等待整理與客戶支出確認，不因主持人持有而追價</td>
+</tr>
+</tbody>
+</table>
+<p>其餘30%可保留現金、短債或低波動配置，以因應出口管制、利率及AI評價修正。</p>
+<p><strong>積極型佈局（可承受 20%+ 回撤）：</strong></p>
+<p>可採「資安平台＋AI應用＋跌深硬體」組合，以PANW、CRWD、NET為主，搭配APP、PLTR及少量AVGO。進場邏輯應建立在營收與獲利已開始兑现，而非单纯题材；其中APP、PLTR與NET估值敏感度較高，应采用小部位、分批及财报后确认的方式。若機器人或其他AI應用只有股價表態，卻看不到訂單與商業模式，不宜因「用鏟子」敘事直接追入。</p>
+<p><strong>保守型佈局（下行保護優先）：</strong></p>
+<p>以TSM、JPM與現金／短債作核心，資安股僅挑PANW或CRWD其中一檔小比例配置。保留至少25%至35%流動部位，避免在出口管制、聯準會升息預期或AI資本支出疑慮升高時被迫賣出。老AI與網通換機股需確認訂單後再增加，不預先押注PQC一定帶來全面換機。</p>
+<h1>五、關鍵風險提示</h1>
+<h3>最大尾部風險</h3>
+<p>最大尾部風險是AI資本支出觸頂、泡沫開始實質破裂，並伴隨企業獲利預估下修。若發生，AVGO、ANET、APP、PLTR、NET等高AI曝險或高估值標的可能出現超過20%的快速修正；資安雖具剛性需求，也難完全避開估值壓縮。</p>
+<p>應對方式是降低槓桿、保留現金，並區分「股價跌但營收未消失」與「訂單及獲利真的轉弱」。主持人所說的便宜，前提是公司營收、獲利與訂單不會消失，而不是只看本益比下降。</p>
+<h3>短期擾動因素</h3>
+<ul>
+<li>美國新增出口管制實體清單，台灣供應鏈可能面臨調查、出貨遞延與現金流壓力。</li>
+<li>輝達要求AI雲端業者審查「客戶的客戶」，可能延長伺服器及晶片交貨時間。</li>
+<li>聯準會官員擔憂AI帶來通膨壓力，市場可能重新定價升息與長債殖利率。</li>
+<li>台股短期自低點急彈、期貨波動放大，四萬點附近可能出現追價與獲利了結拉鋸。</li>
+</ul>
+<h3>本次分析盲點</h3>
+<ul>
+<li>主持人刻意避免完整點名小型股，許多台灣供應鏈只能依產業方向推論，並非他的直接推薦。</li>
+<li>Podcast中的資安事件與部分公司關係屬口語整理，未提供完整技術報告，無法確認每項攻擊細節與責任歸屬。</li>
+<li>PQC換機需求仍有不確定性：大量較新設備可能只需軟體更新，未必形成全面硬體採購潮。</li>
+<li>新聞資料集中於2026年12月，部分事件仍在快速發展，出口管制、併購及監管結果可能變動。</li>
+<li>主持人明確承認不熟悉生技，因此本報告未將AI新藥題材轉化為核心配置。</li>
+</ul>
+<hr />
+<p><em>本報告基於 Podcast 集數：EP724 | ️，分析日期：2026-12-19，由 AI 模型 gpt-5.6-sol 輔助生成。</em><br />
+<em>資訊僅供參考，不構成任何投資建議或邀約。投資有風險，決策請獨立判斷。</em></p></div>
+    </div>
+  </div>
+</div></div>
+<div class="page-footer">本報告基於 EP724 | 🌧️，分析日期：2026-12-19 · 由 AI 模型輔助生成 · 僅供參考，不構成投資建議</div>
+<script>window.__TECH__ = {"AVGO": "<div class=\"sc-tech\"><div class=\"sct-row\"><span class=\"sct-px\">收盤 391.05</span><span class=\"sct-tv\">日均成交值 128.5 億美元</span><span class=\"sct-sig\" style=\"background:#7f8c8d\">均線糾結</span></div><svg class=\"sct-svg\" viewBox=\"0 0 320 70\" preserveAspectRatio=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"6.0,6.1 11.2,6.0 16.4,6.0 21.7,6.0 26.9,6.2 32.1,6.3 37.3,6.4 42.5,6.5 47.8,6.6 53.0,6.8 58.2,7.0 63.4,7.2 68.6,7.5 73.9,7.9 79.1,8.3 84.3,8.7 89.5,9.0 94.7,9.3 100.0,9.7 105.2,10.2 110.4,10.7 115.6,11.1 120.8,11.5 126.1,11.8 131.3,12.2 136.5,12.7 141.7,13.2 146.9,13.6 152.2,14.2 157.4,14.8 162.6,15.4 167.8,15.9 173.1,16.3 178.3,16.6 183.5,16.9 188.7,17.2 193.9,17.7 199.2,18.1 204.4,18.5 209.6,19.1 214.8,19.9 220.0,20.7 225.3,21.3 230.5,21.7 235.7,22.1 240.9,22.4 246.1,22.6 251.4,22.8 256.6,23.0 261.8,23.4 267.0,23.7 272.2,24.1 277.5,24.5 282.7,24.9 287.9,25.0 293.1,25.2 298.3,25.3 303.6,25.3 308.8,25.3 314.0,25.2\" fill=\"none\" stroke=\"#9aa7b4\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,25.4 11.2,26.0 16.4,26.4 21.7,26.9 26.9,27.6 32.1,27.7 37.3,27.5 42.5,27.3 47.8,27.0 53.0,27.0 58.2,27.0 63.4,26.7 68.6,26.2 73.9,26.0 79.1,26.1 84.3,26.9 89.5,27.7 94.7,28.6 100.0,29.1 105.2,29.9 110.4,30.8 115.6,31.4 120.8,31.8 126.1,31.8 131.3,31.7 136.5,32.6 141.7,33.7 146.9,35.0 152.2,36.5 157.4,38.5 162.6,40.4 167.8,41.5 173.1,42.2 178.3,42.2 183.5,41.6 188.7,41.1 193.9,41.1 199.2,40.9 204.4,40.5 209.6,39.8 214.8,40.3 220.0,40.7 225.3,41.9 230.5,43.4 235.7,44.4 240.9,44.4 246.1,43.8 251.4,43.6 256.6,43.1 261.8,42.3 267.0,41.8 272.2,42.1 277.5,42.5 282.7,43.2 287.9,43.6 293.1,43.5 298.3,43.0 303.6,42.5 308.8,41.5 314.0,40.2\" fill=\"none\" stroke=\"#2980b9\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,26.0 11.2,27.5 16.4,28.6 21.7,29.0 26.9,29.8 32.1,29.5 37.3,28.0 42.5,25.6 47.8,22.7 53.0,20.8 58.2,20.0 63.4,20.9 68.6,23.1 73.9,26.6 79.1,28.4 84.3,32.2 89.5,34.6 94.7,37.2 100.0,38.2 105.2,40.7 110.4,41.5 115.6,42.1 120.8,41.2 126.1,39.6 131.3,37.0 136.5,36.5 141.7,37.3 146.9,38.5 152.2,41.6 157.4,47.8 162.6,51.5 167.8,51.8 173.1,51.9 178.3,49.6 183.5,41.1 188.7,34.9 193.9,33.3 199.2,32.2 204.4,31.2 209.6,33.2 214.8,38.2 220.0,40.5 225.3,45.2 230.5,51.4 235.7,55.3 240.9,53.0 246.1,49.7 251.4,45.2 256.6,40.2 261.8,39.6 267.0,41.2 272.2,44.7 277.5,47.5 282.7,50.0 287.9,46.1 293.1,41.7 298.3,37.3 303.6,32.1 308.8,24.4 314.0,19.7\" fill=\"none\" stroke=\"#c89b32\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,28.4 11.2,30.3 16.4,27.1 21.7,29.4 26.9,33.8 32.1,27.1 37.3,22.8 42.5,15.1 47.8,14.7 53.0,24.2 58.2,23.4 63.4,27.3 68.6,25.8 73.9,32.2 79.1,33.4 84.3,42.4 89.5,39.0 94.7,39.1 100.0,37.1 105.2,45.6 110.4,46.5 115.6,42.2 120.8,34.5 126.1,29.0 131.3,33.0 136.5,43.9 141.7,46.2 146.9,40.4 152.2,44.3 157.4,64.0 162.6,62.7 167.8,47.8 173.1,40.5 178.3,32.8 183.5,21.7 188.7,31.8 193.9,39.7 199.2,34.9 204.4,27.7 209.6,32.0 214.8,56.5 220.0,51.2 225.3,58.5 230.5,58.6 235.7,51.9 240.9,45.0 246.1,34.8 251.4,35.7 256.6,33.5 261.8,49.1 267.0,53.2 272.2,52.1 277.5,49.6 282.7,45.9 287.9,29.6 293.1,31.2 298.3,30.1 303.6,23.9 308.8,7.4 314.0,6.2\" fill=\"none\" stroke=\"#0d2137\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><div class=\"sct-ma\"><span style=\"color:#c89b32\">5MA 367.77</span><span style=\"color:#2980b9\">20MA 332.55</span><span style=\"color:#7f8c8d\">120MA 358.38</span></div></div>", "TSM": "<div class=\"sc-tech\"><div class=\"sct-row\"><span class=\"sct-px\">收盤 355.06</span><span class=\"sct-tv\">日均成交值 57.2 億美元</span><span class=\"sct-sig\" style=\"background:#7f8c8d\">均線糾結</span></div><svg class=\"sct-svg\" viewBox=\"0 0 320 70\" preserveAspectRatio=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"6.0,30.1 11.2,29.8 16.4,29.6 21.7,29.3 26.9,29.1 32.1,28.8 37.3,28.5 42.5,28.1 47.8,27.8 53.0,27.6 58.2,27.3 63.4,27.1 68.6,26.9 73.9,26.8 79.1,26.8 84.3,26.7 89.5,26.6 94.7,26.6 100.0,26.5 105.2,26.4 110.4,26.4 115.6,26.3 120.8,26.2 126.1,26.2 131.3,26.1 136.5,26.1 141.7,26.1 146.9,26.1 152.2,26.1 157.4,26.3 162.6,26.3 167.8,26.4 173.1,26.4 178.3,26.4 183.5,26.4 188.7,26.4 193.9,26.5 199.2,26.7 204.4,26.9 209.6,27.1 214.8,27.5 220.0,27.7 225.3,28.0 230.5,28.2 235.7,28.4 240.9,28.6 246.1,28.7 251.4,28.8 256.6,28.9 261.8,29.2 267.0,29.4 272.2,29.7 277.5,30.0 282.7,30.5 287.9,30.8 293.1,31.1 298.3,31.4 303.6,31.7 308.8,32.0 314.0,32.3\" fill=\"none\" stroke=\"#9aa7b4\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,25.2 11.2,24.5 16.4,23.8 21.7,23.1 26.9,22.3 32.1,21.4 37.3,20.4 42.5,19.7 47.8,19.0 53.0,18.5 58.2,18.2 63.4,17.7 68.6,17.2 73.9,17.0 79.1,17.1 84.3,17.5 89.5,17.9 94.7,18.4 100.0,18.6 105.2,19.3 110.4,19.8 115.6,20.3 120.8,20.7 126.1,21.0 131.3,21.4 136.5,22.6 141.7,24.1 146.9,25.4 152.2,26.7 157.4,28.5 162.6,29.9 167.8,30.9 173.1,31.7 178.3,32.0 183.5,32.3 188.7,32.5 193.9,33.3 199.2,34.4 204.4,35.6 209.6,36.7 214.8,38.4 220.0,39.4 225.3,40.9 230.5,42.6 235.7,44.0 240.9,44.7 246.1,45.0 251.4,45.6 256.6,45.9 261.8,45.9 267.0,46.4 272.2,47.3 277.5,48.3 282.7,49.8 287.9,51.1 293.1,52.4 298.3,53.4 303.6,53.8 308.8,53.9 314.0,53.9\" fill=\"none\" stroke=\"#2980b9\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,18.6 11.2,18.1 16.4,17.8 21.7,17.1 26.9,16.6 32.1,15.0 37.3,12.8 42.5,11.0 47.8,9.9 53.0,10.0 58.2,11.3 63.4,14.2 68.6,16.7 73.9,19.7 79.1,22.1 84.3,24.9 89.5,26.6 94.7,28.0 100.0,27.8 105.2,28.5 110.4,28.1 115.6,27.8 120.8,27.0 126.1,26.5 131.3,25.1 136.5,26.0 141.7,27.8 146.9,30.0 152.2,33.0 157.4,38.4 162.6,40.5 167.8,41.2 173.1,41.8 178.3,40.6 183.5,37.0 188.7,35.4 193.9,36.4 199.2,38.9 204.4,42.4 209.6,46.1 214.8,51.6 220.0,52.3 225.3,53.0 230.5,54.4 235.7,54.3 240.9,51.1 246.1,50.1 251.4,48.6 256.6,46.3 261.8,46.0 267.0,47.7 272.2,50.5 277.5,52.5 282.7,56.0 287.9,57.9 293.1,59.1 298.3,60.5 303.6,61.1 308.8,58.8 314.0,57.2\" fill=\"none\" stroke=\"#c89b32\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,18.1 11.2,17.3 16.4,15.9 21.7,16.2 26.9,15.2 32.1,10.5 37.3,6.0 42.5,7.2 47.8,10.7 53.0,15.6 58.2,17.2 63.4,20.3 68.6,20.0 73.9,25.2 79.1,27.9 84.3,31.2 89.5,28.6 94.7,26.9 100.0,24.6 105.2,31.3 110.4,29.2 115.6,27.2 120.8,22.9 126.1,21.9 131.3,24.6 136.5,33.4 141.7,36.0 146.9,33.9 152.2,37.0 157.4,51.7 162.6,44.0 167.8,39.5 173.1,36.8 178.3,31.0 183.5,33.7 188.7,36.0 193.9,44.7 199.2,49.4 204.4,48.4 209.6,52.1 214.8,63.6 220.0,48.1 225.3,53.1 230.5,55.4 235.7,51.6 240.9,47.5 246.1,43.0 251.4,45.7 256.6,43.8 261.8,49.9 267.0,55.9 272.2,57.0 277.5,55.7 282.7,61.6 287.9,59.3 293.1,62.0 298.3,64.0 303.6,58.5 308.8,50.3 314.0,51.0\" fill=\"none\" stroke=\"#0d2137\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><div class=\"sct-ma\"><span style=\"color:#c89b32\">5MA 337.23</span><span style=\"color:#2980b9\">20MA 346.86</span><span style=\"color:#7f8c8d\">120MA 409.31</span></div></div>", "PANW": "<div class=\"sc-tech\"><div class=\"sct-row\"><span class=\"sct-px\">收盤 487.45</span><span class=\"sct-tv\">日均成交值 38.3 億美元</span><span class=\"sct-sig\" style=\"background:#1e8449\">多頭排列</span></div><svg class=\"sct-svg\" viewBox=\"0 0 320 70\" preserveAspectRatio=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"6.0,64.0 11.2,63.4 16.4,62.9 21.7,62.3 26.9,61.7 32.1,61.1 37.3,60.5 42.5,59.9 47.8,59.3 53.0,58.7 58.2,58.1 63.4,57.5 68.6,57.0 73.9,56.5 79.1,56.0 84.3,55.6 89.5,55.2 94.7,54.8 100.0,54.4 105.2,53.9 110.4,53.4 115.6,52.9 120.8,52.4 126.1,51.9 131.3,51.4 136.5,51.1 141.7,50.7 146.9,50.4 152.2,50.1 157.4,50.0 162.6,49.8 167.8,49.6 173.1,49.4 178.3,49.2 183.5,49.0 188.7,48.8 193.9,48.7 199.2,48.5 204.4,48.4 209.6,48.2 214.8,48.1 220.0,47.9 225.3,47.8 230.5,47.6 235.7,47.3 240.9,46.9 246.1,46.6 251.4,46.3 256.6,45.8 261.8,45.4 267.0,44.9 272.2,44.5 277.5,44.1 282.7,43.7 287.9,43.3 293.1,42.9 298.3,42.6 303.6,42.2 308.8,41.9 314.0,41.5\" fill=\"none\" stroke=\"#9aa7b4\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,44.0 11.2,43.7 16.4,43.6 21.7,43.0 26.9,42.0 32.1,41.0 37.3,39.9 42.5,38.6 47.8,37.6 53.0,36.7 58.2,35.3 63.4,34.9 68.6,34.6 73.9,34.6 79.1,34.6 84.3,35.0 89.5,35.3 94.7,35.8 100.0,36.5 105.2,37.1 110.4,37.0 115.6,37.0 120.8,36.8 126.1,36.8 131.3,37.1 136.5,37.6 141.7,38.5 146.9,39.5 152.2,40.4 157.4,41.6 162.6,43.2 167.8,44.3 173.1,45.4 178.3,46.0 183.5,46.7 188.7,47.0 193.9,47.4 199.2,47.9 204.4,48.0 209.6,47.9 214.8,48.5 220.0,49.0 225.3,49.8 230.5,50.3 235.7,50.5 240.9,50.0 246.1,49.3 251.4,48.5 256.6,46.8 261.8,44.5 267.0,42.4 272.2,40.3 277.5,38.3 282.7,36.7 287.9,35.0 293.1,33.4 298.3,31.5 303.6,29.3 308.8,27.4 314.0,25.5\" fill=\"none\" stroke=\"#2980b9\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,38.0 11.2,36.8 16.4,35.9 21.7,35.7 26.9,35.3 32.1,33.6 37.3,32.7 42.5,30.8 47.8,30.3 53.0,30.2 58.2,29.3 63.4,29.4 68.6,30.8 73.9,32.7 79.1,34.3 84.3,39.0 89.5,42.4 94.7,45.8 100.0,47.4 105.2,48.4 110.4,46.1 115.6,43.4 120.8,39.8 126.1,36.9 131.3,35.4 136.5,36.3 141.7,38.6 146.9,41.7 152.2,44.5 157.4,48.4 162.6,51.5 167.8,52.8 173.1,54.2 178.3,55.0 183.5,54.6 188.7,54.1 193.9,54.9 199.2,56.0 204.4,55.6 209.6,53.3 214.8,52.0 220.0,49.8 225.3,47.2 230.5,46.2 235.7,45.9 240.9,42.3 246.1,39.6 251.4,36.5 256.6,30.2 261.8,24.2 267.0,21.1 272.2,16.7 277.5,13.6 282.7,15.0 287.9,16.6 293.1,18.1 298.3,20.0 303.6,20.0 308.8,18.4 314.0,15.5\" fill=\"none\" stroke=\"#c89b32\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,39.8 11.2,34.6 16.4,35.7 21.7,33.1 26.9,33.4 32.1,31.3 37.3,30.2 42.5,26.3 47.8,30.6 53.0,32.7 58.2,26.6 63.4,31.1 68.6,33.1 73.9,39.7 79.1,41.2 84.3,49.7 89.5,48.2 94.7,50.2 100.0,48.1 105.2,45.8 110.4,38.1 115.6,35.1 120.8,31.7 126.1,33.9 131.3,38.1 136.5,42.5 141.7,46.7 146.9,47.2 152.2,47.8 157.4,57.9 162.6,58.1 167.8,53.0 173.1,54.3 178.3,51.9 183.5,55.5 188.7,55.6 193.9,57.4 199.2,59.5 204.4,50.3 209.6,43.7 214.8,49.3 220.0,46.2 225.3,46.4 230.5,45.4 235.7,42.2 240.9,31.1 246.1,33.0 251.4,30.9 256.6,13.7 261.8,12.3 267.0,15.7 272.2,10.9 277.5,15.5 282.7,20.5 287.9,20.3 293.1,23.2 298.3,20.3 303.6,15.7 308.8,12.4 314.0,6.0\" fill=\"none\" stroke=\"#0d2137\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><div class=\"sct-ma\"><span style=\"color:#c89b32\">5MA 455.70</span><span style=\"color:#2980b9\">20MA 422.34</span><span style=\"color:#7f8c8d\">120MA 369.20</span></div></div>", "CRWD": "<div class=\"sc-tech\"><div class=\"sct-row\"><span class=\"sct-px\">收盤 255.14</span><span class=\"sct-tv\">日均成交值 33.7 億美元</span><span class=\"sct-sig\" style=\"background:#1e8449\">多頭排列</span></div><svg class=\"sct-svg\" viewBox=\"0 0 320 70\" preserveAspectRatio=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"6.0,64.0 11.2,63.3 16.4,62.5 21.7,61.7 26.9,60.9 32.1,60.1 37.3,59.3 42.5,58.4 47.8,57.7 53.0,56.9 58.2,56.1 63.4,55.4 68.6,54.7 73.9,54.1 79.1,53.4 84.3,52.9 89.5,52.3 94.7,51.8 100.0,51.2 105.2,50.6 110.4,49.9 115.6,49.2 120.8,48.5 126.1,47.8 131.3,47.2 136.5,46.7 141.7,46.2 146.9,45.7 152.2,45.2 157.4,44.9 162.6,44.6 167.8,44.2 173.1,43.9 178.3,43.6 183.5,43.3 188.7,43.0 193.9,42.7 199.2,42.5 204.4,42.2 209.6,42.0 214.8,41.8 220.0,41.7 225.3,41.6 230.5,41.4 235.7,41.1 240.9,40.8 246.1,40.4 251.4,40.1 256.6,39.6 261.8,39.2 267.0,38.8 272.2,38.4 277.5,38.1 282.7,37.7 287.9,37.5 293.1,37.2 298.3,36.9 303.6,36.6 308.8,36.3 314.0,36.0\" fill=\"none\" stroke=\"#9aa7b4\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,33.8 11.2,32.6 16.4,31.7 21.7,30.3 26.9,28.5 32.1,26.9 37.3,25.2 42.5,23.3 47.8,21.6 53.0,20.1 58.2,18.1 63.4,17.3 68.6,16.8 73.9,16.6 79.1,16.6 84.3,16.9 89.5,17.5 94.7,18.1 100.0,18.8 105.2,19.4 110.4,19.3 115.6,19.2 120.8,19.0 126.1,19.0 131.3,19.1 136.5,19.7 141.7,20.6 146.9,21.6 152.2,22.3 157.4,23.6 162.6,25.2 167.8,26.2 173.1,27.2 178.3,27.8 183.5,28.2 188.7,28.3 193.9,28.4 199.2,28.6 204.4,28.7 209.6,28.5 214.8,29.3 220.0,30.8 225.3,32.5 230.5,34.1 235.7,35.4 240.9,35.8 246.1,36.1 251.4,36.2 256.6,35.4 261.8,33.9 267.0,33.1 272.2,32.3 277.5,31.7 282.7,31.5 287.9,31.5 293.1,31.5 298.3,31.2 303.6,30.8 308.8,30.7 314.0,30.3\" fill=\"none\" stroke=\"#2980b9\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,19.8 11.2,18.7 16.4,17.2 21.7,17.0 26.9,16.2 32.1,14.2 37.3,12.6 42.5,10.8 47.8,10.7 53.0,11.1 58.2,10.5 63.4,11.6 68.6,13.6 73.9,15.5 79.1,17.6 84.3,23.0 89.5,27.0 94.7,30.9 100.0,32.1 105.2,32.8 110.4,29.4 115.6,25.5 120.8,20.8 126.1,17.7 131.3,15.1 136.5,15.9 141.7,18.2 146.9,20.8 152.2,23.8 157.4,28.8 162.6,32.7 167.8,34.2 173.1,36.3 178.3,37.7 183.5,36.3 188.7,35.1 193.9,35.8 199.2,36.5 204.4,35.5 209.6,34.0 214.8,33.7 220.0,35.3 225.3,36.3 230.5,39.5 235.7,42.5 240.9,41.8 246.1,39.1 251.4,35.8 256.6,28.7 261.8,22.9 267.0,21.8 272.2,19.0 277.5,18.2 282.7,22.4 287.9,26.5 293.1,28.6 298.3,31.5 303.6,32.8 308.8,32.1 314.0,29.3\" fill=\"none\" stroke=\"#c89b32\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,21.3 11.2,17.2 16.4,15.2 21.7,14.1 26.9,13.3 32.1,11.1 37.3,9.5 42.5,6.0 47.8,13.7 53.0,15.1 58.2,8.2 63.4,15.1 68.6,16.1 73.9,22.9 79.1,25.6 84.3,35.5 89.5,35.1 94.7,35.5 100.0,28.6 105.2,29.4 110.4,18.2 115.6,15.8 120.8,12.2 126.1,13.0 131.3,16.1 136.5,22.3 141.7,27.2 146.9,25.6 152.2,27.7 157.4,41.3 162.6,41.5 167.8,34.8 173.1,36.4 178.3,34.5 183.5,34.1 188.7,35.9 193.9,37.9 199.2,39.9 204.4,30.0 209.6,26.3 214.8,34.3 220.0,46.0 225.3,44.9 230.5,45.8 235.7,41.3 240.9,31.0 246.1,32.3 251.4,28.7 256.6,10.1 261.8,12.6 267.0,25.1 272.2,18.4 277.5,24.6 282.7,31.4 287.9,33.2 293.1,35.5 298.3,33.0 303.6,31.0 308.8,27.6 314.0,19.6\" fill=\"none\" stroke=\"#0d2137\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><div class=\"sct-ma\"><span style=\"color:#c89b32\">5MA 238.09</span><span style=\"color:#2980b9\">20MA 236.38</span><span style=\"color:#7f8c8d\">120MA 226.44</span></div></div>", "NET": "<div class=\"sc-tech\"><div class=\"sct-row\"><span class=\"sct-px\">收盤 374.83</span><span class=\"sct-tv\">日均成交值 20.8 億美元</span><span class=\"sct-sig\" style=\"background:#1e8449\">多頭排列</span></div><svg class=\"sct-svg\" viewBox=\"0 0 320 70\" preserveAspectRatio=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"6.0,58.8 11.2,58.3 16.4,57.8 21.7,57.3 26.9,56.7 32.1,56.1 37.3,55.5 42.5,54.9 47.8,54.4 53.0,53.9 58.2,53.4 63.4,52.9 68.6,52.4 73.9,52.0 79.1,51.6 84.3,51.3 89.5,51.0 94.7,50.7 100.0,50.4 105.2,50.1 110.4,49.7 115.6,49.4 120.8,49.1 126.1,48.9 131.3,48.5 136.5,48.2 141.7,47.9 146.9,47.7 152.2,47.4 157.4,47.3 162.6,47.0 167.8,46.7 173.1,46.4 178.3,46.1 183.5,45.7 188.7,45.4 193.9,45.1 199.2,44.9 204.4,44.7 209.6,44.6 214.8,44.6 220.0,44.5 225.3,44.4 230.5,44.3 235.7,44.1 240.9,43.8 246.1,43.4 251.4,43.1 256.6,42.6 261.8,42.0 267.0,41.6 272.2,41.1 277.5,40.6 282.7,40.2 287.9,40.0 293.1,39.7 298.3,39.2 303.6,38.9 308.8,38.4 314.0,38.0\" fill=\"none\" stroke=\"#9aa7b4\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,33.7 11.2,32.6 16.4,31.6 21.7,30.3 26.9,28.7 32.1,27.3 37.3,25.7 42.5,24.2 47.8,23.6 53.0,23.0 58.2,21.8 63.4,21.4 68.6,21.0 73.9,21.0 79.1,21.4 84.3,21.9 89.5,23.0 94.7,24.3 100.0,25.3 105.2,26.4 110.4,26.9 115.6,27.4 120.8,27.9 126.1,28.5 131.3,29.3 136.5,30.7 141.7,32.7 146.9,34.4 152.2,36.0 157.4,38.0 162.6,39.9 167.8,41.1 173.1,42.0 178.3,42.2 183.5,42.1 188.7,41.9 193.9,42.0 199.2,42.1 204.4,42.3 209.6,42.3 214.8,43.3 220.0,44.2 225.3,45.0 230.5,45.7 235.7,46.0 240.9,45.0 246.1,43.6 251.4,42.4 256.6,40.2 261.8,37.3 267.0,35.3 272.2,33.6 277.5,32.7 282.7,32.4 287.9,32.6 293.1,32.4 298.3,31.4 303.6,30.1 308.8,28.7 314.0,27.2\" fill=\"none\" stroke=\"#2980b9\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,18.9 11.2,18.7 16.4,18.8 21.7,19.2 26.9,19.8 32.1,19.8 37.3,19.4 42.5,19.2 47.8,19.5 53.0,20.3 58.2,19.3 63.4,20.0 68.6,20.6 73.9,22.2 79.1,24.3 84.3,29.7 89.5,34.1 94.7,38.7 100.0,40.2 105.2,41.2 110.4,38.8 115.6,35.9 120.8,32.9 126.1,32.0 131.3,31.4 136.5,35.2 141.7,40.7 146.9,45.2 152.2,49.5 157.4,55.0 162.6,56.0 167.8,53.6 173.1,51.0 178.3,46.9 183.5,40.8 188.7,37.7 193.9,37.7 199.2,39.5 204.4,40.6 209.6,41.9 214.8,44.4 220.0,44.6 225.3,44.4 230.5,45.9 235.7,46.5 240.9,41.7 246.1,38.3 251.4,34.7 256.6,27.2 261.8,20.0 267.0,17.4 272.2,13.8 277.5,12.2 282.7,15.8 287.9,22.0 293.1,26.2 298.3,28.9 303.6,29.0 308.8,26.0 314.0,20.6\" fill=\"none\" stroke=\"#c89b32\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,20.5 11.2,18.5 16.4,19.2 21.7,21.3 26.9,19.7 32.1,20.5 37.3,16.2 42.5,18.1 47.8,23.1 53.0,23.5 58.2,15.6 63.4,19.8 68.6,21.1 73.9,30.8 79.1,34.1 84.3,42.5 89.5,41.9 94.7,44.4 100.0,37.9 105.2,39.4 110.4,30.2 115.6,27.7 120.8,29.4 126.1,33.1 131.3,36.6 136.5,49.0 141.7,55.4 146.9,51.9 152.2,54.8 157.4,64.0 162.6,53.9 167.8,43.5 173.1,38.5 178.3,34.7 183.5,33.2 188.7,38.5 193.9,43.6 199.2,47.2 204.4,40.6 209.6,39.4 214.8,51.3 220.0,44.6 225.3,46.2 230.5,47.9 235.7,42.3 240.9,27.7 246.1,27.4 251.4,28.5 256.6,10.3 261.8,6.0 267.0,15.0 272.2,9.3 277.5,20.3 282.7,28.1 287.9,37.0 293.1,36.1 298.3,22.8 303.6,20.8 308.8,13.5 314.0,9.8\" fill=\"none\" stroke=\"#0d2137\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><div class=\"sct-ma\"><span style=\"color:#c89b32\">5MA 348.89</span><span style=\"color:#2980b9\">20MA 332.90</span><span style=\"color:#7f8c8d\">120MA 307.08</span></div></div>", "OKTA": "<div class=\"sc-tech\"><div class=\"sct-row\"><span class=\"sct-px\">收盤 223.88</span><span class=\"sct-tv\">日均成交值 8.5 億美元</span><span class=\"sct-sig\" style=\"background:#1e8449\">多頭排列</span></div><svg class=\"sct-svg\" viewBox=\"0 0 320 70\" preserveAspectRatio=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"6.0,64.0 11.2,63.4 16.4,62.9 21.7,62.2 26.9,61.5 32.1,60.9 37.3,60.2 42.5,59.5 47.8,58.8 53.0,58.1 58.2,57.4 63.4,56.8 68.6,56.1 73.9,55.5 79.1,54.9 84.3,54.4 89.5,53.8 94.7,53.3 100.0,52.7 105.2,52.1 110.4,51.5 115.6,50.9 120.8,50.2 126.1,49.5 131.3,48.9 136.5,48.3 141.7,47.8 146.9,47.3 152.2,46.8 157.4,46.4 162.6,46.1 167.8,45.6 173.1,45.2 178.3,44.8 183.5,44.4 188.7,44.0 193.9,43.6 199.2,43.2 204.4,42.9 209.6,42.6 214.8,42.3 220.0,42.0 225.3,41.6 230.5,41.3 235.7,40.8 240.9,40.4 246.1,40.0 251.4,39.6 256.6,39.0 261.8,38.5 267.0,38.1 272.2,37.6 277.5,37.2 282.7,36.8 287.9,36.5 293.1,36.1 298.3,35.7 303.6,35.4 308.8,35.0 314.0,34.6\" fill=\"none\" stroke=\"#9aa7b4\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,33.9 11.2,32.9 16.4,32.1 21.7,30.9 26.9,29.5 32.1,28.4 37.3,27.1 42.5,25.7 47.8,24.5 53.0,23.2 58.2,21.4 63.4,20.3 68.6,19.3 73.9,18.6 79.1,18.1 84.3,18.0 89.5,18.0 94.7,18.1 100.0,18.0 105.2,18.2 110.4,17.7 115.6,17.2 120.8,16.6 126.1,16.2 131.3,16.0 136.5,16.1 141.7,17.0 146.9,17.8 152.2,18.5 157.4,19.8 162.6,21.6 167.8,22.9 173.1,24.2 178.3,25.1 183.5,25.8 188.7,25.9 193.9,26.2 199.2,26.7 204.4,27.1 209.6,26.9 214.8,27.5 220.0,27.9 225.3,28.7 230.5,29.2 235.7,29.6 240.9,29.4 246.1,28.8 251.4,28.3 256.6,27.1 261.8,25.6 267.0,24.5 272.2,23.2 277.5,22.4 282.7,22.0 287.9,21.7 293.1,21.3 298.3,20.5 303.6,19.6 308.8,19.1 314.0,18.6\" fill=\"none\" stroke=\"#2980b9\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,24.1 11.2,22.9 16.4,22.0 21.7,21.6 26.9,20.9 32.1,19.2 37.3,17.4 42.5,15.9 47.8,14.9 53.0,14.1 58.2,11.8 63.4,10.9 68.6,10.0 73.9,10.7 79.1,12.0 84.3,16.9 89.5,20.9 94.7,24.5 100.0,24.8 105.2,25.6 110.4,22.8 115.6,19.5 120.8,16.0 126.1,14.5 131.3,12.2 136.5,12.8 141.7,16.6 146.9,20.6 152.2,24.0 157.4,29.6 162.6,33.9 167.8,34.7 173.1,35.9 178.3,36.9 183.5,35.6 188.7,34.1 193.9,34.0 199.2,34.4 204.4,33.0 209.6,30.3 214.8,29.4 220.0,26.3 225.3,23.7 230.5,23.1 235.7,23.0 240.9,20.3 246.1,20.3 251.4,19.0 256.6,15.6 261.8,13.4 267.0,14.2 272.2,12.3 277.5,12.5 282.7,16.4 287.9,20.0 293.1,21.4 298.3,23.2 303.6,23.1 308.8,21.3 314.0,18.2\" fill=\"none\" stroke=\"#c89b32\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,26.2 11.2,22.4 16.4,20.9 21.7,18.6 26.9,16.7 32.1,17.3 37.3,13.6 42.5,13.4 47.8,13.7 53.0,12.5 58.2,6.0 63.4,8.8 68.6,9.1 73.9,17.1 79.1,18.9 84.3,30.5 89.5,29.1 94.7,26.8 100.0,18.8 105.2,22.8 110.4,16.4 115.6,12.6 120.8,9.3 126.1,11.2 131.3,11.6 136.5,19.1 141.7,31.8 146.9,29.2 152.2,28.4 157.4,39.3 162.6,40.6 167.8,35.8 173.1,35.4 178.3,33.2 183.5,33.1 188.7,32.9 193.9,35.4 199.2,37.4 204.4,26.0 209.6,19.8 214.8,28.2 220.0,20.1 225.3,24.6 230.5,22.6 235.7,19.5 240.9,14.7 246.1,20.1 251.4,17.9 256.6,6.0 261.8,8.1 267.0,18.8 272.2,10.7 277.5,18.9 282.7,25.6 287.9,26.0 293.1,25.6 298.3,20.0 303.6,18.3 308.8,16.6 314.0,10.5\" fill=\"none\" stroke=\"#0d2137\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><div class=\"sct-ma\"><span style=\"color:#c89b32\">5MA 209.81</span><span style=\"color:#2980b9\">20MA 209.01</span><span style=\"color:#7f8c8d\">120MA 179.79</span></div></div>", "FTNT": "<div class=\"sc-tech\"><div class=\"sct-row\"><span class=\"sct-px\">收盤 189.82</span><span class=\"sct-tv\">日均成交值 11.3 億美元</span><span class=\"sct-sig\" style=\"background:#7f8c8d\">均線糾結</span></div><svg class=\"sct-svg\" viewBox=\"0 0 320 70\" preserveAspectRatio=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"6.0,48.1 11.2,47.5 16.4,46.9 21.7,46.3 26.9,45.6 32.1,45.0 37.3,44.3 42.5,43.6 47.8,42.9 53.0,42.2 58.2,41.5 63.4,40.8 68.6,40.2 73.9,39.5 79.1,38.9 84.3,38.4 89.5,37.8 94.7,37.3 100.0,36.7 105.2,36.1 110.4,35.6 115.6,35.0 120.8,34.4 126.1,33.9 131.3,33.8 136.5,33.7 141.7,33.6 146.9,33.5 152.2,33.5 157.4,33.5 162.6,33.5 167.8,33.5 173.1,33.6 178.3,33.6 183.5,33.6 188.7,33.7 193.9,33.7 199.2,33.7 204.4,33.8 209.6,33.9 214.8,34.0 220.0,34.1 225.3,34.2 230.5,34.3 235.7,34.3 240.9,34.3 246.1,34.2 251.4,34.2 256.6,34.1 261.8,33.9 267.0,33.8 272.2,33.5 277.5,33.3 282.7,33.2 287.9,33.0 293.1,32.9 298.3,32.7 303.6,32.6 308.8,32.4 314.0,32.2\" fill=\"none\" stroke=\"#9aa7b4\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,27.5 11.2,27.1 16.4,26.9 21.7,26.2 26.9,25.3 32.1,24.4 37.3,23.3 42.5,22.0 47.8,20.8 53.0,19.7 58.2,18.2 63.4,17.3 68.6,16.6 73.9,16.1 79.1,15.8 84.3,15.8 89.5,15.9 94.7,16.1 100.0,16.3 105.2,16.5 110.4,16.2 115.6,16.0 120.8,15.6 126.1,15.8 131.3,17.3 136.5,19.0 141.7,21.2 146.9,23.6 152.2,25.9 157.4,28.5 162.6,31.4 167.8,34.1 173.1,36.6 178.3,38.8 183.5,40.8 188.7,42.4 193.9,44.2 199.2,46.0 204.4,47.6 209.6,49.2 214.8,51.3 220.0,53.3 225.3,55.3 230.5,56.8 235.7,56.8 240.9,56.5 246.1,55.7 251.4,55.0 256.6,53.6 261.8,51.5 267.0,49.6 272.2,47.2 277.5,45.2 282.7,43.6 287.9,41.9 293.1,40.3 298.3,38.5 303.6,36.6 308.8,34.8 314.0,32.6\" fill=\"none\" stroke=\"#2980b9\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,20.3 11.2,20.1 16.4,19.8 21.7,19.8 26.9,19.8 32.1,18.7 37.3,17.5 42.5,15.2 47.8,13.5 53.0,12.0 58.2,9.9 63.4,8.5 68.6,8.6 73.9,9.4 79.1,10.5 84.3,14.4 89.5,17.7 94.7,20.7 100.0,22.2 105.2,23.6 110.4,21.9 115.6,20.1 120.8,18.0 126.1,18.0 131.3,23.2 136.5,29.9 141.7,38.6 146.9,47.3 152.2,54.1 157.4,56.6 162.6,59.3 167.8,59.9 173.1,60.5 178.3,60.7 183.5,59.7 188.7,58.4 193.9,58.3 199.2,58.1 204.4,57.6 209.6,57.3 214.8,57.7 220.0,56.5 225.3,55.3 230.5,54.8 235.7,53.5 240.9,50.5 246.1,48.3 251.4,46.0 256.6,41.4 261.8,35.5 267.0,31.9 272.2,25.9 277.5,21.6 282.7,20.6 287.9,21.4 293.1,21.4 298.3,23.3 303.6,23.6 308.8,22.4 314.0,19.8\" fill=\"none\" stroke=\"#c89b32\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,22.3 11.2,20.1 16.4,20.4 21.7,18.2 26.9,18.2 32.1,16.5 37.3,14.1 42.5,8.7 47.8,10.2 53.0,10.3 58.2,6.0 63.4,7.4 68.6,9.0 73.9,14.2 79.1,15.8 84.3,25.6 89.5,23.8 94.7,24.2 100.0,21.8 105.2,22.6 110.4,17.3 115.6,14.7 120.8,13.4 126.1,21.8 131.3,48.5 136.5,50.8 141.7,58.4 146.9,56.9 152.2,55.9 157.4,61.2 162.6,64.0 167.8,61.2 173.1,60.4 178.3,56.9 183.5,55.8 188.7,57.6 193.9,60.6 199.2,59.7 204.4,54.1 209.6,54.4 214.8,59.6 220.0,54.6 225.3,53.6 230.5,51.7 235.7,48.2 240.9,44.5 246.1,43.6 251.4,41.8 256.6,29.1 261.8,18.6 267.0,26.1 272.2,13.8 277.5,20.5 282.7,23.8 287.9,22.5 293.1,26.2 298.3,23.7 303.6,21.8 308.8,17.7 314.0,9.8\" fill=\"none\" stroke=\"#0d2137\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><div class=\"sct-ma\"><span style=\"color:#c89b32\">5MA 176.68</span><span style=\"color:#2980b9\">20MA 159.99</span><span style=\"color:#7f8c8d\">120MA 160.48</span></div></div>", "ZS": "<div class=\"sc-tech\"><div class=\"sct-row\"><span class=\"sct-px\">收盤 284.45</span><span class=\"sct-tv\">日均成交值 10.1 億美元</span><span class=\"sct-sig\" style=\"background:#1e8449\">多頭排列</span></div><svg class=\"sct-svg\" viewBox=\"0 0 320 70\" preserveAspectRatio=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"6.0,64.0 11.2,63.8 16.4,63.6 21.7,63.4 26.9,63.1 32.1,62.9 37.3,62.6 42.5,62.3 47.8,62.1 53.0,61.8 58.2,61.5 63.4,61.2 68.6,60.9 73.9,60.6 79.1,60.4 84.3,60.1 89.5,59.9 94.7,59.6 100.0,59.3 105.2,59.0 110.4,58.6 115.6,58.2 120.8,57.8 126.1,57.5 131.3,57.2 136.5,56.9 141.7,56.6 146.9,56.4 152.2,56.2 157.4,56.0 162.6,55.9 167.8,55.9 173.1,55.8 178.3,55.7 183.5,55.7 188.7,55.7 193.9,55.5 199.2,55.3 204.4,55.1 209.6,54.9 214.8,54.8 220.0,54.5 225.3,54.1 230.5,53.8 235.7,53.5 240.9,53.0 246.1,52.6 251.4,52.1 256.6,51.6 261.8,51.0 267.0,50.5 272.2,50.0 277.5,49.5 282.7,49.1 287.9,48.6 293.1,48.2 298.3,47.8 303.6,47.4 308.8,46.9 314.0,46.5\" fill=\"none\" stroke=\"#9aa7b4\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,51.3 11.2,51.0 16.4,50.8 21.7,50.4 26.9,49.9 32.1,49.5 37.3,48.9 42.5,47.9 47.8,47.0 53.0,45.9 58.2,44.6 63.4,43.9 68.6,43.2 73.9,42.7 79.1,42.2 84.3,42.0 89.5,41.9 94.7,41.8 100.0,41.5 105.2,41.0 110.4,39.8 115.6,38.6 120.8,37.4 126.1,36.3 131.3,35.4 136.5,34.6 141.7,34.1 146.9,33.9 152.2,33.7 157.4,33.9 162.6,34.6 167.8,35.1 173.1,35.8 178.3,36.3 183.5,36.9 188.7,37.2 193.9,37.6 199.2,38.2 204.4,38.8 209.6,39.4 214.8,40.6 220.0,41.2 225.3,41.8 230.5,42.3 235.7,42.4 240.9,42.0 246.1,41.3 251.4,40.5 256.6,39.0 261.8,37.2 267.0,35.7 272.2,34.0 277.5,32.4 282.7,31.1 287.9,29.8 293.1,28.6 298.3,27.3 303.6,25.8 308.8,24.4 314.0,22.9\" fill=\"none\" stroke=\"#2980b9\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,43.1 11.2,43.7 16.4,44.6 21.7,45.8 26.9,47.0 32.1,46.8 37.3,46.6 42.5,45.5 47.8,44.4 53.0,43.0 58.2,40.1 63.4,38.2 68.6,36.9 73.9,36.3 79.1,36.1 84.3,38.1 89.5,39.2 94.7,40.3 100.0,39.4 105.2,38.1 110.4,34.4 115.6,30.6 120.8,27.0 126.1,25.1 131.3,24.3 136.5,25.7 141.7,28.6 146.9,31.3 152.2,33.8 157.4,37.2 162.6,40.3 167.8,42.3 173.1,44.6 178.3,47.0 183.5,47.9 188.7,48.3 193.9,48.9 199.2,49.7 204.4,49.3 209.6,48.4 214.8,48.2 220.0,45.2 225.3,41.6 230.5,39.0 235.7,36.3 240.9,31.2 246.1,29.0 251.4,26.3 256.6,20.7 261.8,16.2 267.0,15.2 272.2,12.9 277.5,12.1 282.7,15.2 287.9,18.3 293.1,19.9 298.3,22.1 303.6,23.1 308.8,22.6 314.0,20.6\" fill=\"none\" stroke=\"#c89b32\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,48.9 11.2,46.4 16.4,46.8 21.7,46.4 26.9,46.7 32.1,47.5 37.3,45.5 42.5,41.4 47.8,40.9 53.0,39.6 58.2,33.0 63.4,36.1 68.6,35.0 73.9,38.1 79.1,38.2 84.3,43.3 89.5,41.3 94.7,40.5 100.0,33.9 105.2,31.4 110.4,24.6 115.6,22.5 120.8,22.7 126.1,24.4 131.3,27.5 136.5,31.4 141.7,36.9 146.9,36.4 152.2,36.6 157.4,44.7 162.6,47.1 167.8,46.6 173.1,48.2 178.3,48.6 183.5,48.8 188.7,49.1 193.9,49.8 199.2,52.0 204.4,47.0 209.6,44.0 214.8,48.2 220.0,34.7 225.3,33.8 230.5,34.1 235.7,30.7 240.9,22.5 246.1,23.5 251.4,20.8 256.6,6.0 261.8,8.3 267.0,17.3 272.2,12.0 277.5,16.8 282.7,21.8 287.9,23.5 293.1,25.2 298.3,23.3 303.6,21.9 308.8,19.2 314.0,13.2\" fill=\"none\" stroke=\"#0d2137\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><div class=\"sct-ma\"><span style=\"color:#c89b32\">5MA 265.54</span><span style=\"color:#2980b9\">20MA 259.67</span><span style=\"color:#7f8c8d\">120MA 199.27</span></div></div>", "JPM": "<div class=\"sc-tech\"><div class=\"sct-row\"><span class=\"sct-px\">收盤 304.23</span><span class=\"sct-tv\">日均成交值 27.2 億美元</span><span class=\"sct-sig\" style=\"background:#7f8c8d\">均線糾結</span></div><svg class=\"sct-svg\" viewBox=\"0 0 320 70\" preserveAspectRatio=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"6.0,25.6 11.2,25.3 16.4,25.1 21.7,24.9 26.9,24.7 32.1,24.6 37.3,24.4 42.5,24.2 47.8,24.1 53.0,23.9 58.2,23.8 63.4,23.6 68.6,23.5 73.9,23.3 79.1,23.1 84.3,22.9 89.5,22.7 94.7,22.5 100.0,22.3 105.2,22.1 110.4,21.9 115.6,21.7 120.8,21.6 126.1,21.3 131.3,21.0 136.5,20.7 141.7,20.4 146.9,20.1 152.2,19.7 157.4,19.4 162.6,19.1 167.8,18.8 173.1,18.5 178.3,18.1 183.5,17.9 188.7,17.6 193.9,17.2 199.2,17.0 204.4,16.8 209.6,16.6 214.8,16.5 220.0,16.4 225.3,16.4 230.5,16.3 235.7,16.2 240.9,16.2 246.1,16.0 251.4,15.9 256.6,15.9 261.8,16.0 267.0,16.1 272.2,16.3 277.5,16.4 282.7,16.6 287.9,16.8 293.1,17.1 298.3,17.5 303.6,17.8 308.8,18.0 314.0,18.2\" fill=\"none\" stroke=\"#9aa7b4\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,6.8 11.2,7.8 16.4,8.8 21.7,9.9 26.9,11.0 32.1,12.4 37.3,13.6 42.5,14.7 47.8,15.8 53.0,16.9 58.2,18.0 63.4,18.7 68.6,19.7 73.9,20.4 79.1,21.0 84.3,21.5 89.5,22.3 94.7,22.6 100.0,22.7 105.2,22.8 110.4,23.3 115.6,23.4 120.8,23.4 126.1,23.0 131.3,22.5 136.5,22.3 141.7,21.9 146.9,21.6 152.2,20.5 157.4,20.2 162.6,20.2 167.8,19.8 173.1,19.3 178.3,18.9 183.5,18.6 188.7,18.3 193.9,18.1 199.2,18.3 204.4,18.8 209.6,19.6 214.8,20.6 220.0,21.4 225.3,22.3 230.5,23.3 235.7,24.3 240.9,25.0 246.1,25.8 251.4,26.4 256.6,27.9 261.8,28.8 267.0,29.7 272.2,31.1 277.5,32.5 282.7,34.4 287.9,36.3 293.1,38.7 298.3,41.0 303.6,42.8 308.8,43.8 314.0,44.6\" fill=\"none\" stroke=\"#2980b9\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,15.3 11.2,18.2 16.4,19.1 21.7,20.4 26.9,21.4 32.1,23.4 37.3,24.2 42.5,24.9 47.8,25.1 53.0,25.5 58.2,25.3 63.4,25.0 68.6,25.0 73.9,23.9 79.1,23.1 84.3,21.8 89.5,22.0 94.7,21.3 100.0,21.3 105.2,21.1 110.4,22.6 115.6,22.5 120.8,22.4 126.1,21.7 131.3,20.3 136.5,19.3 141.7,18.1 146.9,17.7 152.2,15.3 157.4,16.4 162.6,16.9 167.8,16.6 173.1,15.9 178.3,17.5 183.5,16.5 188.7,14.3 193.9,15.0 199.2,17.3 204.4,20.9 209.6,25.2 214.8,31.9 220.0,35.9 225.3,38.3 230.5,39.7 235.7,39.2 240.9,37.0 246.1,35.6 251.4,34.1 256.6,33.3 261.8,34.3 267.0,35.7 272.2,38.0 277.5,40.4 282.7,43.7 287.9,46.5 293.1,50.4 298.3,54.4 303.6,58.3 308.8,58.7 314.0,58.4\" fill=\"none\" stroke=\"#c89b32\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,14.5 11.2,20.6 16.4,22.1 21.7,26.0 26.9,23.8 32.1,24.5 37.3,24.5 42.5,25.6 47.8,27.2 53.0,25.4 58.2,24.0 63.4,22.7 68.6,25.4 73.9,21.8 79.1,21.6 84.3,17.6 89.5,23.5 94.7,21.8 100.0,21.9 105.2,20.6 110.4,25.3 115.6,23.0 120.8,21.3 126.1,18.0 131.3,14.0 136.5,20.2 141.7,16.8 146.9,19.3 152.2,6.0 157.4,19.9 162.6,22.6 167.8,15.4 173.1,15.4 178.3,14.2 183.5,14.7 188.7,11.6 193.9,19.1 199.2,26.8 204.4,32.3 209.6,36.0 214.8,45.1 220.0,39.3 225.3,38.9 230.5,39.2 235.7,33.4 240.9,34.0 246.1,32.3 251.4,31.4 256.6,35.3 261.8,38.2 267.0,41.1 272.2,44.1 277.5,43.1 282.7,52.0 287.9,52.3 293.1,60.5 298.3,64.0 303.6,62.5 308.8,54.1 314.0,51.0\" fill=\"none\" stroke=\"#0d2137\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><div class=\"sct-ma\"><span style=\"color:#c89b32\">5MA 296.33</span><span style=\"color:#2980b9\">20MA 311.05</span><span style=\"color:#7f8c8d\">120MA 339.16</span></div></div>", "ANET": "<div class=\"sc-tech\"><div class=\"sct-row\"><span class=\"sct-px\">收盤 226.20</span><span class=\"sct-tv\">日均成交值 16.0 億美元</span><span class=\"sct-sig\" style=\"background:#1e8449\">多頭排列</span></div><svg class=\"sct-svg\" viewBox=\"0 0 320 70\" preserveAspectRatio=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"6.0,51.8 11.2,51.3 16.4,50.8 21.7,50.4 26.9,50.0 32.1,49.6 37.3,49.2 42.5,48.8 47.8,48.4 53.0,48.1 58.2,47.7 63.4,47.4 68.6,47.2 73.9,47.1 79.1,47.0 84.3,47.0 89.5,46.8 94.7,46.8 100.0,46.7 105.2,46.7 110.4,46.7 115.6,46.6 120.8,46.3 126.1,46.0 131.3,45.7 136.5,45.5 141.7,45.3 146.9,45.1 152.2,44.9 157.4,44.8 162.6,44.6 167.8,44.2 173.1,43.9 178.3,43.6 183.5,43.2 188.7,42.9 193.9,42.7 199.2,42.4 204.4,42.2 209.6,42.1 214.8,42.1 220.0,42.1 225.3,42.1 230.5,42.0 235.7,41.9 240.9,41.7 246.1,41.3 251.4,41.0 256.6,40.8 261.8,40.6 267.0,40.4 272.2,40.2 277.5,40.0 282.7,39.9 287.9,39.7 293.1,39.5 298.3,39.3 303.6,39.0 308.8,38.6 314.0,38.2\" fill=\"none\" stroke=\"#9aa7b4\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,31.6 11.2,31.2 16.4,30.9 21.7,30.3 26.9,29.5 32.1,28.8 37.3,28.2 42.5,27.4 47.8,26.4 53.0,25.4 58.2,24.7 63.4,23.7 68.6,23.2 73.9,23.3 79.1,23.9 84.3,24.8 89.5,25.8 94.7,26.8 100.0,27.7 105.2,29.2 110.4,30.6 115.6,31.8 120.8,32.5 126.1,33.3 131.3,34.1 136.5,35.8 141.7,37.6 146.9,39.6 152.2,41.2 157.4,43.5 162.6,45.5 167.8,46.5 173.1,47.4 178.3,47.3 183.5,46.4 188.7,45.5 193.9,45.4 199.2,45.1 204.4,44.7 209.6,43.9 214.8,44.1 220.0,44.1 225.3,44.9 230.5,45.8 235.7,46.3 240.9,45.7 246.1,44.3 251.4,43.1 256.6,42.1 261.8,40.5 267.0,39.6 272.2,39.3 277.5,38.9 282.7,39.2 287.9,40.0 293.1,40.3 298.3,40.2 303.6,39.4 308.8,38.3 314.0,36.7\" fill=\"none\" stroke=\"#2980b9\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,24.1 11.2,24.2 16.4,24.6 21.7,24.6 26.9,24.8 32.1,24.7 37.3,24.3 42.5,22.1 47.8,20.0 53.0,18.9 58.2,17.3 63.4,16.6 68.6,18.5 73.9,22.0 79.1,26.4 84.3,33.3 89.5,38.1 94.7,42.1 100.0,44.1 105.2,46.6 110.4,47.4 115.6,48.4 120.8,47.4 126.1,46.9 131.3,44.7 136.5,45.3 141.7,47.5 146.9,50.5 152.2,51.9 157.4,56.3 162.6,55.9 167.8,52.1 173.1,49.5 178.3,46.3 183.5,38.1 188.7,33.5 193.9,33.4 199.2,33.2 204.4,33.6 209.6,36.6 214.8,41.7 220.0,43.2 225.3,46.3 230.5,51.5 235.7,54.1 240.9,51.6 246.1,48.5 251.4,43.3 256.6,36.9 261.8,33.2 267.0,31.6 272.2,32.0 277.5,32.6 282.7,34.9 287.9,36.0 293.1,36.4 298.3,36.9 303.6,35.3 308.8,29.9 314.0,23.5\" fill=\"none\" stroke=\"#c89b32\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,23.0 11.2,24.4 16.4,26.2 21.7,25.6 26.9,24.8 32.1,22.3 37.3,22.7 42.5,15.4 47.8,15.0 53.0,19.2 58.2,14.2 63.4,19.3 68.6,24.8 73.9,32.6 79.1,41.1 84.3,48.6 89.5,43.4 94.7,44.9 100.0,42.2 105.2,53.7 110.4,52.6 115.6,48.4 120.8,39.9 126.1,40.2 131.3,42.3 136.5,55.6 141.7,59.7 146.9,54.7 152.2,47.3 157.4,64.0 162.6,53.9 167.8,40.6 173.1,41.6 178.3,31.5 183.5,22.9 188.7,31.0 193.9,39.9 199.2,40.4 204.4,33.9 209.6,37.7 214.8,56.7 220.0,47.4 225.3,55.9 230.5,59.8 235.7,50.5 240.9,44.1 246.1,32.4 251.4,29.6 256.6,27.7 261.8,32.1 267.0,36.3 272.2,34.2 277.5,33.0 282.7,39.0 287.9,37.7 293.1,38.0 298.3,36.9 303.6,25.1 308.8,11.6 314.0,6.0\" fill=\"none\" stroke=\"#0d2137\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><div class=\"sct-ma\"><span style=\"color:#c89b32\">5MA 205.94</span><span style=\"color:#2980b9\">20MA 190.71</span><span style=\"color:#7f8c8d\">120MA 188.99</span></div></div>", "APP": "<div class=\"sc-tech\"><div class=\"sct-row\"><span class=\"sct-px\">收盤 491.71</span><span class=\"sct-tv\">日均成交值 24.1 億美元</span><span class=\"sct-sig\" style=\"background:#1e8449\">多頭排列</span></div><svg class=\"sct-svg\" viewBox=\"0 0 320 70\" preserveAspectRatio=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"6.0,20.0 11.2,20.2 16.4,20.3 21.7,20.5 26.9,20.7 32.1,21.0 37.3,21.2 42.5,21.6 47.8,21.9 53.0,22.3 58.2,22.7 63.4,23.0 68.6,23.4 73.9,23.8 79.1,24.1 84.3,24.4 89.5,24.8 94.7,25.1 100.0,25.4 105.2,25.8 110.4,26.2 115.6,26.6 120.8,26.9 126.1,27.4 131.3,27.8 136.5,28.2 141.7,28.7 146.9,29.1 152.2,29.5 157.4,29.8 162.6,29.9 167.8,30.1 173.1,30.2 178.3,30.4 183.5,30.5 188.7,30.7 193.9,31.0 199.2,31.4 204.4,31.8 209.6,32.2 214.8,32.7 220.0,33.1 225.3,33.4 230.5,33.7 235.7,34.0 240.9,34.2 246.1,34.3 251.4,34.4 256.6,34.6 261.8,34.9 267.0,35.1 272.2,35.2 277.5,35.2 282.7,35.3 287.9,35.3 293.1,35.4 298.3,35.4 303.6,35.5 308.8,35.6 314.0,35.6\" fill=\"none\" stroke=\"#9aa7b4\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,44.2 11.2,44.3 16.4,44.3 21.7,44.6 26.9,45.0 32.1,45.5 37.3,45.9 42.5,46.3 47.8,46.6 53.0,46.9 58.2,47.4 63.4,48.1 68.6,48.8 73.9,49.5 79.1,50.0 84.3,50.4 89.5,51.1 94.7,51.7 100.0,52.2 105.2,52.8 110.4,53.3 115.6,53.9 120.8,54.3 126.1,54.7 131.3,55.0 136.5,55.4 141.7,56.0 146.9,56.3 152.2,56.5 157.4,55.6 162.6,54.4 167.8,52.8 173.1,51.5 178.3,49.9 183.5,48.6 188.7,47.1 193.9,45.5 199.2,44.1 204.4,42.7 209.6,41.4 214.8,40.5 220.0,39.2 225.3,37.9 230.5,36.6 235.7,35.0 240.9,33.0 246.1,30.8 251.4,28.9 256.6,27.5 261.8,27.1 267.0,27.1 272.2,26.9 277.5,26.4 282.7,26.1 287.9,25.5 293.1,25.2 298.3,25.0 303.6,24.5 308.8,23.8 314.0,22.6\" fill=\"none\" stroke=\"#2980b9\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,44.0 11.2,44.9 16.4,45.9 21.7,47.0 26.9,48.4 32.1,50.3 37.3,51.4 42.5,52.6 47.8,53.0 53.0,53.1 58.2,52.7 63.4,53.2 68.6,53.5 73.9,54.3 79.1,54.3 84.3,54.8 89.5,54.9 94.7,54.9 100.0,54.6 105.2,55.3 110.4,55.6 115.6,55.9 120.8,56.4 126.1,56.7 131.3,57.1 136.5,58.5 141.7,59.9 146.9,60.7 152.2,60.2 157.4,55.7 162.6,48.5 167.8,40.6 173.1,33.9 178.3,28.1 183.5,26.4 188.7,25.6 193.9,25.4 199.2,25.3 204.4,25.9 209.6,26.5 214.8,29.2 220.0,31.0 225.3,31.8 230.5,32.3 235.7,31.4 240.9,28.8 246.1,26.4 251.4,24.6 256.6,23.6 261.8,24.1 267.0,25.0 272.2,24.7 277.5,24.1 282.7,22.5 287.9,19.8 293.1,17.9 298.3,17.9 303.6,17.4 308.8,16.9 314.0,15.0\" fill=\"none\" stroke=\"#c89b32\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,45.9 11.2,46.4 16.4,47.0 21.7,50.4 26.9,52.4 32.1,55.2 37.3,52.2 42.5,52.9 47.8,52.4 53.0,52.6 58.2,53.3 63.4,54.7 68.6,54.4 73.9,56.6 79.1,52.8 84.3,55.7 89.5,55.0 94.7,54.3 100.0,55.3 105.2,56.1 110.4,57.0 115.6,56.9 120.8,56.4 126.1,57.1 131.3,58.2 136.5,64.0 141.7,63.9 146.9,60.3 152.2,54.5 157.4,35.9 162.6,28.1 167.8,24.0 173.1,27.2 178.3,25.2 183.5,27.6 188.7,24.2 193.9,22.9 199.2,26.4 204.4,28.2 209.6,30.8 214.8,37.6 220.0,32.0 225.3,30.4 230.5,30.8 235.7,26.4 240.9,24.2 246.1,20.1 251.4,21.3 256.6,26.0 261.8,29.0 267.0,28.6 272.2,18.9 277.5,18.1 282.7,17.8 287.9,15.5 293.1,19.2 298.3,19.0 303.6,15.6 308.8,15.2 314.0,6.0\" fill=\"none\" stroke=\"#0d2137\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><div class=\"sct-ma\"><span style=\"color:#c89b32\">5MA 450.89</span><span style=\"color:#2980b9\">20MA 416.48</span><span style=\"color:#7f8c8d\">120MA 357.40</span></div></div>", "PLTR": "<div class=\"sc-tech\"><div class=\"sct-row\"><span class=\"sct-px\">收盤 204.26</span><span class=\"sct-tv\">日均成交值 37.5 億美元</span><span class=\"sct-sig\" style=\"background:#1e8449\">多頭排列</span></div><svg class=\"sct-svg\" viewBox=\"0 0 320 70\" preserveAspectRatio=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"6.0,60.8 11.2,60.5 16.4,60.2 21.7,59.8 26.9,59.3 32.1,58.9 37.3,58.5 42.5,58.1 47.8,57.7 53.0,57.4 58.2,56.9 63.4,56.4 68.6,56.0 73.9,55.6 79.1,55.2 84.3,54.8 89.5,54.5 94.7,54.0 100.0,53.6 105.2,53.2 110.4,52.8 115.6,52.4 120.8,51.9 126.1,51.4 131.3,51.0 136.5,50.7 141.7,50.4 146.9,50.0 152.2,49.7 157.4,49.6 162.6,49.4 167.8,49.1 173.1,48.9 178.3,48.7 183.5,48.4 188.7,48.2 193.9,48.0 199.2,47.9 204.4,47.9 209.6,47.9 214.8,48.0 220.0,47.9 225.3,47.7 230.5,47.5 235.7,47.2 240.9,47.0 246.1,46.6 251.4,46.2 256.6,45.8 261.8,45.5 267.0,45.2 272.2,44.8 277.5,44.3 282.7,43.9 287.9,43.4 293.1,43.0 298.3,42.4 303.6,41.9 308.8,41.3 314.0,40.7\" fill=\"none\" stroke=\"#9aa7b4\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,33.1 11.2,33.1 16.4,33.0 21.7,32.7 26.9,31.8 32.1,31.5 37.3,30.9 42.5,29.9 47.8,28.8 53.0,27.4 58.2,25.5 63.4,23.9 68.6,22.3 73.9,21.2 79.1,20.1 84.3,19.7 89.5,19.2 94.7,18.9 100.0,18.4 105.2,18.3 110.4,18.0 115.6,17.5 120.8,17.0 126.1,16.5 131.3,16.2 136.5,16.4 141.7,16.9 146.9,17.7 152.2,18.7 157.4,20.6 162.6,22.8 167.8,24.5 173.1,26.3 178.3,27.5 183.5,28.8 188.7,29.6 193.9,31.1 199.2,32.7 204.4,34.7 209.6,36.6 214.8,38.9 220.0,40.7 225.3,42.3 230.5,43.8 235.7,44.9 240.9,45.6 246.1,45.5 251.4,45.1 256.6,44.7 261.8,43.6 267.0,42.9 272.2,42.2 277.5,41.3 282.7,41.0 287.9,40.6 293.1,40.3 298.3,39.5 303.6,38.3 308.8,36.6 314.0,34.4\" fill=\"none\" stroke=\"#2980b9\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,24.2 11.2,23.5 16.4,23.1 21.7,24.0 26.9,24.4 32.1,24.6 37.3,24.2 42.5,23.3 47.8,22.1 53.0,20.5 58.2,16.9 63.4,13.5 68.6,10.5 73.9,9.3 79.1,9.0 84.3,13.1 89.5,15.7 94.7,18.6 100.0,18.4 105.2,19.2 110.4,17.3 115.6,16.5 120.8,15.4 126.1,16.2 131.3,16.2 136.5,18.4 141.7,22.1 146.9,26.2 152.2,30.6 157.4,38.0 162.6,42.2 167.8,43.8 173.1,45.0 178.3,44.8 183.5,41.9 188.7,40.5 193.9,42.1 199.2,44.3 204.4,47.1 209.6,50.2 214.8,54.6 220.0,54.7 225.3,53.9 230.5,52.7 235.7,49.4 240.9,45.0 246.1,41.3 251.4,37.3 256.6,34.0 261.8,33.0 267.0,31.4 272.2,30.7 277.5,29.9 282.7,30.1 287.9,29.7 293.1,30.0 298.3,31.2 303.6,32.1 308.8,29.7 314.0,25.4\" fill=\"none\" stroke=\"#c89b32\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,23.1 11.2,25.1 16.4,25.5 21.7,25.5 26.9,22.8 32.1,24.0 37.3,23.4 42.5,21.0 47.8,19.2 53.0,15.1 58.2,6.0 63.4,6.0 68.6,6.3 73.9,13.1 79.1,13.6 84.3,26.4 89.5,19.2 94.7,20.6 100.0,12.5 105.2,17.4 110.4,16.9 115.6,15.0 120.8,15.1 126.1,16.8 131.3,17.2 136.5,28.1 141.7,33.2 146.9,35.8 152.2,39.0 157.4,53.8 162.6,49.1 167.8,41.3 173.1,41.6 178.3,38.4 183.5,39.1 188.7,42.3 193.9,49.0 199.2,52.4 204.4,52.3 209.6,55.0 214.8,64.0 220.0,50.0 225.3,48.3 230.5,46.2 235.7,38.6 240.9,42.0 246.1,31.2 251.4,28.3 256.6,30.1 261.8,33.5 267.0,33.9 272.2,27.8 277.5,24.3 282.7,30.9 287.9,31.9 293.1,35.3 298.3,33.5 303.6,29.1 308.8,18.6 314.0,10.2\" fill=\"none\" stroke=\"#0d2137\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><div class=\"sct-ma\"><span style=\"color:#c89b32\">5MA 187.17</span><span style=\"color:#2980b9\">20MA 176.96</span><span style=\"color:#7f8c8d\">120MA 169.84</span></div></div>", "INTC": "<div class=\"sc-tech\"><div class=\"sct-row\"><span class=\"sct-px\">收盤 58.80</span><span class=\"sct-tv\">日均成交值 62.6 億美元</span><span class=\"sct-sig\" style=\"background:#7f8c8d\">均線糾結</span></div><svg class=\"sct-svg\" viewBox=\"0 0 320 70\" preserveAspectRatio=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"6.0,23.0 11.2,22.6 16.4,22.2 21.7,21.8 26.9,21.4 32.1,21.1 37.3,20.7 42.5,20.4 47.8,20.1 53.0,19.9 58.2,19.6 63.4,19.4 68.6,19.1 73.9,18.9 79.1,18.8 84.3,18.8 89.5,18.7 94.7,18.8 100.0,18.8 105.2,18.9 110.4,18.9 115.6,19.0 120.8,19.2 126.1,19.3 131.3,19.5 136.5,19.9 141.7,20.3 146.9,20.7 152.2,21.1 157.4,21.5 162.6,21.8 167.8,22.2 173.1,22.6 178.3,22.9 183.5,23.3 188.7,23.8 193.9,24.2 199.2,24.6 204.4,25.0 209.6,25.4 214.8,25.8 220.0,26.1 225.3,26.5 230.5,26.8 235.7,27.2 240.9,27.5 246.1,27.8 251.4,28.2 256.6,28.6 261.8,29.0 267.0,29.4 272.2,29.9 277.5,30.4 282.7,31.0 287.9,31.5 293.1,32.0 298.3,32.6 303.6,33.1 308.8,33.6 314.0,34.1\" fill=\"none\" stroke=\"#9aa7b4\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,21.4 11.2,20.3 16.4,19.2 21.7,18.0 26.9,16.8 32.1,15.7 37.3,14.9 42.5,14.5 47.8,14.3 53.0,14.0 58.2,13.9 63.4,13.8 68.6,13.5 73.9,13.6 79.1,14.2 84.3,14.9 89.5,16.1 94.7,17.4 100.0,18.6 105.2,20.3 110.4,21.7 115.6,22.7 120.8,23.6 126.1,24.6 131.3,25.7 136.5,27.9 141.7,30.1 146.9,32.2 152.2,34.4 157.4,36.6 162.6,38.5 167.8,40.2 173.1,42.0 178.3,43.4 183.5,44.8 188.7,46.0 193.9,47.5 199.2,48.9 204.4,50.5 209.6,51.7 214.8,53.1 220.0,54.3 225.3,55.9 230.5,57.5 235.7,58.9 240.9,59.2 246.1,59.1 251.4,59.1 256.6,58.9 261.8,58.6 267.0,58.7 272.2,58.8 277.5,58.8 282.7,59.2 287.9,59.5 293.1,59.8 298.3,60.0 303.6,60.0 308.8,59.9 314.0,59.7\" fill=\"none\" stroke=\"#2980b9\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,6.0 11.2,6.9 16.4,8.2 21.7,8.6 26.9,9.8 32.1,10.3 37.3,10.3 42.5,10.9 47.8,12.0 53.0,14.1 58.2,16.4 63.4,18.8 68.6,20.3 73.9,22.7 79.1,24.6 84.3,27.0 89.5,28.5 94.7,30.3 100.0,31.1 105.2,32.7 110.4,33.1 115.6,33.4 120.8,33.1 126.1,32.7 131.3,31.6 136.5,35.0 141.7,39.9 146.9,45.2 152.2,51.2 157.4,57.5 162.6,59.0 167.8,59.1 173.1,59.5 178.3,58.9 183.5,57.4 188.7,56.9 193.9,57.5 199.2,58.0 204.4,59.2 209.6,60.1 214.8,61.5 220.0,60.8 225.3,60.8 230.5,60.9 235.7,60.6 240.9,59.3 246.1,58.9 251.4,58.0 256.6,56.6 261.8,56.4 267.0,57.0 272.2,58.1 277.5,58.6 282.7,60.2 287.9,60.8 293.1,61.4 298.3,62.0 303.6,62.7 308.8,61.8 314.0,61.1\" fill=\"none\" stroke=\"#c89b32\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,6.6 11.2,12.2 16.4,12.2 21.7,8.8 26.9,9.0 32.1,9.5 37.3,12.0 42.5,15.0 47.8,14.5 53.0,19.3 58.2,21.2 63.4,23.9 68.6,22.7 73.9,26.5 79.1,28.7 84.3,33.1 89.5,31.4 94.7,31.6 100.0,30.6 105.2,36.6 110.4,35.4 115.6,32.6 120.8,30.0 126.1,28.6 131.3,31.3 136.5,52.4 141.7,57.0 146.9,56.6 152.2,58.4 157.4,63.2 162.6,60.0 167.8,57.5 173.1,58.5 178.3,55.0 183.5,56.1 188.7,57.3 193.9,60.6 199.2,60.9 204.4,61.3 209.6,60.4 214.8,64.0 220.0,57.3 225.3,61.2 230.5,61.4 235.7,59.1 240.9,57.7 246.1,55.0 251.4,56.6 256.6,54.6 261.8,58.2 267.0,60.5 272.2,60.7 277.5,59.0 282.7,62.4 287.9,61.3 293.1,63.5 298.3,64.0 303.6,62.1 308.8,58.1 314.0,58.0\" fill=\"none\" stroke=\"#0d2137\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><div class=\"sct-ma\"><span style=\"color:#c89b32\">5MA 54.84</span><span style=\"color:#2980b9\">20MA 56.61</span><span style=\"color:#7f8c8d\">120MA 88.64</span></div></div>", "AMD": "<div class=\"sc-tech\"><div class=\"sct-row\"><span class=\"sct-px\">收盤 512.84</span><span class=\"sct-tv\">日均成交值 143.1 億美元</span><span class=\"sct-sig\" style=\"background:#7f8c8d\">均線糾結</span></div><svg class=\"sct-svg\" viewBox=\"0 0 320 70\" preserveAspectRatio=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"6.0,49.5 11.2,48.8 16.4,48.0 21.7,47.3 26.9,46.5 32.1,45.8 37.3,45.0 42.5,44.3 47.8,43.5 53.0,42.9 58.2,42.2 63.4,41.6 68.6,41.0 73.9,40.5 79.1,40.1 84.3,39.7 89.5,39.2 94.7,38.9 100.0,38.5 105.2,38.2 110.4,37.8 115.6,37.5 120.8,37.2 126.1,36.9 131.3,36.7 136.5,36.6 141.7,36.5 146.9,36.5 152.2,36.4 157.4,36.4 162.6,36.4 167.8,36.2 173.1,36.0 178.3,35.8 183.5,35.6 188.7,35.5 193.9,35.5 199.2,35.6 204.4,35.5 209.6,35.6 214.8,35.8 220.0,35.9 225.3,36.2 230.5,36.3 235.7,36.4 240.9,36.5 246.1,36.5 251.4,36.5 256.6,36.6 261.8,36.8 267.0,36.9 272.2,37.1 277.5,37.3 282.7,37.6 287.9,37.8 293.1,38.0 298.3,38.2 303.6,38.4 308.8,38.4 314.0,38.6\" fill=\"none\" stroke=\"#9aa7b4\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,34.7 11.2,33.0 16.4,31.4 21.7,29.6 26.9,27.7 32.1,25.6 37.3,23.8 42.5,22.1 47.8,20.6 53.0,19.2 58.2,18.2 63.4,17.0 68.6,15.8 73.9,15.1 79.1,14.9 84.3,15.2 89.5,16.2 94.7,17.2 100.0,17.9 105.2,19.4 110.4,20.7 115.6,21.6 120.8,22.2 126.1,22.6 131.3,23.2 136.5,24.7 141.7,26.6 146.9,28.6 152.2,30.5 157.4,33.0 162.6,34.9 167.8,35.9 173.1,37.0 178.3,37.2 183.5,36.9 188.7,36.9 193.9,37.3 199.2,37.6 204.4,37.9 209.6,38.1 214.8,39.2 220.0,40.1 225.3,41.9 230.5,43.9 235.7,45.6 240.9,46.5 246.1,46.5 251.4,46.9 256.6,46.8 261.8,46.3 267.0,46.5 272.2,47.6 277.5,48.5 282.7,50.2 287.9,52.2 293.1,53.7 298.3,54.7 303.6,55.3 308.8,55.6 314.0,55.3\" fill=\"none\" stroke=\"#2980b9\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,12.3 11.2,12.7 16.4,13.4 21.7,13.6 26.9,14.2 32.1,14.1 37.3,12.9 42.5,10.9 47.8,9.3 53.0,9.1 58.2,10.3 63.4,12.1 68.6,14.2 73.9,17.7 79.1,20.5 84.3,24.3 89.5,26.9 94.7,30.3 100.0,31.1 105.2,33.7 110.4,34.3 115.6,34.6 120.8,33.4 126.1,32.2 131.3,29.4 136.5,30.0 141.7,33.0 146.9,36.6 152.2,40.9 157.4,48.5 162.6,51.2 167.8,49.2 173.1,47.7 178.3,44.7 183.5,36.1 188.7,32.1 193.9,32.3 199.2,32.9 204.4,33.9 209.6,38.5 214.8,43.7 220.0,46.1 225.3,50.3 230.5,56.2 235.7,59.3 240.9,59.1 246.1,58.6 251.4,56.5 256.6,52.5 261.8,51.3 267.0,51.2 272.2,53.3 277.5,54.3 282.7,58.2 287.9,59.7 293.1,60.6 298.3,60.8 303.6,60.0 308.8,55.3 314.0,50.9\" fill=\"none\" stroke=\"#c89b32\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,10.4 11.2,15.8 16.4,15.9 21.7,14.9 26.9,14.0 32.1,9.7 37.3,10.2 42.5,6.0 47.8,6.8 53.0,12.8 58.2,15.8 63.4,19.1 68.6,16.4 73.9,24.6 79.1,26.6 84.3,34.6 89.5,32.4 94.7,33.1 100.0,28.9 105.2,39.5 110.4,37.4 115.6,34.0 120.8,27.1 126.1,22.8 131.3,25.6 136.5,40.2 141.7,49.2 146.9,45.2 152.2,44.0 157.4,64.0 162.6,53.4 167.8,39.3 173.1,37.8 178.3,28.8 183.5,21.2 188.7,33.3 193.9,40.4 199.2,40.6 204.4,34.2 209.6,43.9 214.8,59.3 220.0,52.4 225.3,61.9 230.5,63.6 235.7,59.2 240.9,58.5 246.1,50.0 251.4,51.4 256.6,43.6 261.8,52.9 267.0,58.3 272.2,60.6 277.5,56.1 282.7,63.3 287.9,60.2 293.1,63.0 298.3,61.3 303.6,52.2 308.8,39.7 314.0,38.3\" fill=\"none\" stroke=\"#0d2137\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><div class=\"sct-ma\"><span style=\"color:#c89b32\">5MA 459.75</span><span style=\"color:#2980b9\">20MA 441.22</span><span style=\"color:#7f8c8d\">120MA 511.86</span></div></div>", "GOOG": "<div class=\"sc-tech\"><div class=\"sct-row\"><span class=\"sct-px\">收盤 278.61</span><span class=\"sct-tv\">日均成交值 71.5 億美元</span><span class=\"sct-sig\" style=\"background:#7f8c8d\">均線糾結</span></div><svg class=\"sct-svg\" viewBox=\"0 0 320 70\" preserveAspectRatio=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"6.0,7.1 11.2,6.9 16.4,6.8 21.7,6.7 26.9,6.6 32.1,6.5 37.3,6.4 42.5,6.4 47.8,6.3 53.0,6.3 58.2,6.2 63.4,6.1 68.6,6.0 73.9,6.0 79.1,6.0 84.3,6.1 89.5,6.1 94.7,6.2 100.0,6.4 105.2,6.7 110.4,7.0 115.6,7.4 120.8,7.8 126.1,8.2 131.3,8.7 136.5,9.3 141.7,9.8 146.9,10.4 152.2,11.0 157.4,11.6 162.6,12.1 167.8,12.6 173.1,13.1 178.3,13.6 183.5,14.0 188.7,14.5 193.9,15.0 199.2,15.6 204.4,16.0 209.6,16.6 214.8,17.0 220.0,17.4 225.3,17.9 230.5,18.4 235.7,18.8 240.9,19.2 246.1,19.5 251.4,19.8 256.6,20.2 261.8,20.6 267.0,21.0 272.2,21.5 277.5,21.9 282.7,22.3 287.9,22.7 293.1,23.1 298.3,23.6 303.6,23.9 308.8,24.3 314.0,24.7\" fill=\"none\" stroke=\"#9aa7b4\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,15.5 11.2,15.6 16.4,15.6 21.7,15.3 26.9,15.3 32.1,15.2 37.3,15.0 42.5,14.7 47.8,14.1 53.0,13.7 58.2,13.3 63.4,13.2 68.6,12.9 73.9,12.8 79.1,12.8 84.3,13.0 89.5,13.3 94.7,13.7 100.0,13.8 105.2,14.3 110.4,15.1 115.6,15.8 120.8,16.4 126.1,17.0 131.3,18.6 136.5,20.5 141.7,22.5 146.9,24.5 152.2,26.3 157.4,28.2 162.6,30.2 167.8,32.1 173.1,34.1 178.3,35.7 183.5,37.2 188.7,38.5 193.9,40.3 199.2,42.1 204.4,43.7 209.6,45.2 214.8,46.8 220.0,47.8 225.3,49.1 230.5,50.6 235.7,50.9 240.9,50.5 246.1,49.9 251.4,49.6 256.6,49.6 261.8,49.6 267.0,49.6 272.2,49.8 277.5,50.0 282.7,50.7 287.9,51.6 293.1,52.5 298.3,53.2 303.6,53.6 308.8,53.8 314.0,53.5\" fill=\"none\" stroke=\"#2980b9\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,13.1 11.2,14.6 16.4,15.8 21.7,15.1 26.9,15.6 32.1,15.7 37.3,15.1 42.5,14.2 47.8,13.4 53.0,12.2 58.2,11.3 63.4,10.7 68.6,10.1 73.9,10.5 79.1,10.5 84.3,11.9 89.5,12.9 94.7,14.5 100.0,16.1 105.2,19.0 110.4,21.4 115.6,24.5 120.8,26.9 126.1,28.0 131.3,32.7 136.5,37.4 141.7,41.8 146.9,46.5 152.2,50.7 157.4,50.8 162.6,50.1 167.8,49.1 173.1,48.3 178.3,47.9 183.5,46.2 188.7,45.2 193.9,45.8 199.2,46.7 204.4,48.1 209.6,51.0 214.8,54.5 220.0,54.7 225.3,54.8 230.5,55.8 235.7,55.6 240.9,52.3 246.1,50.2 251.4,48.7 256.6,46.7 261.8,45.6 267.0,46.5 272.2,48.5 277.5,49.7 282.7,52.1 287.9,54.1 293.1,56.7 298.3,59.3 303.6,61.3 308.8,60.4 314.0,58.8\" fill=\"none\" stroke=\"#c89b32\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,14.1 11.2,15.3 16.4,16.4 21.7,14.3 26.9,17.8 32.1,14.6 37.3,12.4 42.5,12.0 47.8,10.3 53.0,11.8 58.2,10.0 63.4,9.3 68.6,9.0 73.9,12.6 79.1,11.8 84.3,16.6 89.5,14.7 94.7,17.0 100.0,20.3 105.2,26.5 110.4,28.6 115.6,30.4 120.8,28.8 126.1,25.8 131.3,49.8 136.5,52.3 141.7,52.4 146.9,52.3 152.2,46.8 157.4,50.1 162.6,48.8 167.8,47.6 173.1,48.2 178.3,44.7 183.5,41.9 188.7,43.6 193.9,50.4 199.2,52.7 204.4,51.7 209.6,56.7 214.8,60.9 220.0,51.5 225.3,53.3 230.5,56.7 235.7,55.8 240.9,44.0 246.1,41.1 251.4,46.0 256.6,46.5 261.8,50.1 267.0,48.8 272.2,51.2 277.5,52.1 282.7,58.3 287.9,60.4 293.1,61.5 298.3,64.0 303.6,62.2 308.8,54.1 314.0,52.0\" fill=\"none\" stroke=\"#0d2137\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><div class=\"sct-ma\"><span style=\"color:#c89b32\">5MA 267.56</span><span style=\"color:#2980b9\">20MA 276.17</span><span style=\"color:#7f8c8d\">120MA 323.67</span></div></div>", "000063": "<div class=\"sc-tech sct-na\">行情資料暫無</div>", "CSCO": "<div class=\"sc-tech\"><div class=\"sct-row\"><span class=\"sct-px\">收盤 130.97</span><span class=\"sct-tv\">日均成交值 34.4 億美元</span><span class=\"sct-sig\" style=\"background:#7f8c8d\">均線糾結</span></div><svg class=\"sct-svg\" viewBox=\"0 0 320 70\" preserveAspectRatio=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"6.0,36.9 11.2,36.6 16.4,36.3 21.7,36.0 26.9,35.7 32.1,35.4 37.3,35.0 42.5,34.6 47.8,34.2 53.0,33.8 58.2,33.5 63.4,33.2 68.6,32.9 73.9,32.6 79.1,32.3 84.3,32.1 89.5,31.9 94.7,31.6 100.0,31.5 105.2,31.3 110.4,31.1 115.6,30.9 120.8,30.7 126.1,30.5 131.3,30.3 136.5,30.3 141.7,30.2 146.9,30.2 152.2,30.4 157.4,30.6 162.6,30.9 167.8,31.1 173.1,31.3 178.3,31.6 183.5,31.8 188.7,32.0 193.9,32.3 199.2,32.6 204.4,32.9 209.6,33.2 214.8,33.7 220.0,34.0 225.3,34.5 230.5,34.8 235.7,35.1 240.9,35.4 246.1,35.6 251.4,35.8 256.6,36.0 261.8,36.1 267.0,36.2 272.2,36.2 277.5,36.2 282.7,36.3 287.9,36.3 293.1,36.3 298.3,36.3 303.6,36.2 308.8,36.2 314.0,36.0\" fill=\"none\" stroke=\"#9aa7b4\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,37.5 11.2,37.7 16.4,38.0 21.7,38.1 26.9,38.2 32.1,37.9 37.3,37.7 42.5,37.0 47.8,36.5 53.0,35.9 58.2,35.5 63.4,35.1 68.6,34.7 73.9,34.3 79.1,34.4 84.3,34.5 89.5,34.9 94.7,34.8 100.0,34.8 105.2,34.9 110.4,34.9 115.6,34.7 120.8,34.4 126.1,34.2 131.3,34.2 136.5,34.7 141.7,35.6 146.9,36.6 152.2,37.6 157.4,39.0 162.6,40.8 167.8,42.0 173.1,43.2 178.3,44.1 183.5,44.7 188.7,45.5 193.9,46.4 199.2,47.2 204.4,47.9 209.6,48.7 214.8,49.8 220.0,50.8 225.3,52.0 230.5,53.2 235.7,54.0 240.9,54.5 246.1,54.5 251.4,54.6 256.6,54.2 261.8,53.2 267.0,52.0 272.2,50.7 277.5,49.1 282.7,48.0 287.9,46.8 293.1,45.2 298.3,43.4 303.6,41.6 308.8,39.6 314.0,37.0\" fill=\"none\" stroke=\"#2980b9\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,39.6 11.2,41.0 16.4,40.8 21.7,40.5 26.9,40.0 32.1,38.4 37.3,36.6 42.5,33.5 47.8,30.7 53.0,28.9 58.2,27.1 63.4,26.4 68.6,27.2 73.9,28.3 79.1,29.7 84.3,32.9 89.5,35.5 94.7,37.9 100.0,39.7 105.2,41.1 110.4,41.4 115.6,40.3 120.8,39.0 126.1,38.1 131.3,37.0 136.5,37.6 141.7,40.1 146.9,42.5 152.2,44.4 157.4,48.1 162.6,51.2 167.8,52.0 173.1,53.4 178.3,54.2 183.5,52.4 188.7,51.9 193.9,53.1 199.2,54.0 204.4,55.0 209.6,57.1 214.8,58.5 220.0,57.9 225.3,58.2 230.5,59.1 235.7,58.4 240.9,56.2 246.1,54.8 251.4,52.7 256.6,48.4 261.8,44.9 267.0,41.3 272.2,36.8 277.5,31.3 282.7,29.3 287.9,27.0 293.1,24.6 298.3,24.2 303.6,24.3 308.8,21.7 314.0,17.8\" fill=\"none\" stroke=\"#c89b32\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,40.9 11.2,40.8 16.4,40.6 21.7,39.6 26.9,37.9 32.1,33.0 37.3,32.1 42.5,24.7 47.8,25.5 53.0,29.1 58.2,24.1 63.4,28.5 68.6,28.9 73.9,30.9 79.1,36.4 84.3,39.9 89.5,41.2 94.7,40.9 100.0,40.1 105.2,43.5 110.4,41.2 115.6,35.8 120.8,34.2 126.1,35.7 131.3,38.2 136.5,44.1 141.7,48.2 146.9,46.3 152.2,45.3 157.4,56.7 162.6,59.4 167.8,52.5 173.1,53.2 178.3,49.4 183.5,47.6 188.7,56.8 193.9,58.4 199.2,57.6 204.4,54.6 209.6,58.2 214.8,64.0 220.0,55.1 225.3,59.2 230.5,58.9 235.7,54.8 240.9,53.2 246.1,48.1 251.4,48.5 256.6,37.5 261.8,36.9 267.0,35.2 272.2,26.1 277.5,21.0 282.7,27.4 287.9,25.3 293.1,23.2 298.3,24.0 303.6,21.6 308.8,14.3 314.0,6.0\" fill=\"none\" stroke=\"#0d2137\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><div class=\"sct-ma\"><span style=\"color:#c89b32\">5MA 122.76</span><span style=\"color:#2980b9\">20MA 109.41</span><span style=\"color:#7f8c8d\">120MA 110.11</span></div></div>", "2345": "<div class=\"sc-tech\"><div class=\"sct-row\"><span class=\"sct-px\">收盤 1840.0</span><span class=\"sct-tv\">日均成交值 99 億元</span><span class=\"sct-sig\" style=\"background:#7f8c8d\">均線糾結</span></div><svg class=\"sct-svg\" viewBox=\"0 0 320 70\" preserveAspectRatio=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"6.0,6.8 11.2,6.7 16.4,6.6 21.7,6.5 26.9,6.4 32.1,6.3 37.3,6.3 42.5,6.2 47.8,6.1 53.0,6.1 58.2,6.0 63.4,6.0 68.6,6.0 73.9,6.1 79.1,6.2 84.3,6.2 89.5,6.3 94.7,6.4 100.0,6.6 105.2,6.8 110.4,7.1 115.6,7.4 120.8,7.7 126.1,8.1 131.3,8.5 136.5,8.9 141.7,9.4 146.9,9.9 152.2,10.4 157.4,11.0 162.6,11.6 167.8,12.0 173.1,12.4 178.3,12.8 183.5,13.2 188.7,13.7 193.9,14.3 199.2,14.9 204.4,15.5 209.6,16.0 214.8,16.6 220.0,17.0 225.3,17.5 230.5,17.9 235.7,18.4 240.9,18.8 246.1,19.2 251.4,19.6 256.6,19.9 261.8,20.2 267.0,20.6 272.2,21.1 277.5,21.5 282.7,21.9 287.9,22.3 293.1,22.7 298.3,23.1 303.6,23.5 308.8,23.7 314.0,24.0\" fill=\"none\" stroke=\"#9aa7b4\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,21.3 11.2,21.7 16.4,22.3 21.7,23.2 26.9,23.9 32.1,24.8 37.3,25.3 42.5,25.3 47.8,25.4 53.0,25.7 58.2,25.4 63.4,25.0 68.6,24.8 73.9,24.4 79.1,24.1 84.3,23.7 89.5,23.3 94.7,22.8 100.0,22.9 105.2,23.1 110.4,23.5 115.6,23.9 120.8,24.1 126.1,24.2 131.3,24.7 136.5,25.5 141.7,26.8 146.9,28.5 152.2,30.4 157.4,32.5 162.6,34.4 167.8,36.0 173.1,37.3 178.3,38.8 183.5,40.0 188.7,41.7 193.9,43.6 199.2,45.2 204.4,46.5 209.6,48.0 214.8,49.2 220.0,50.0 225.3,51.0 230.5,51.4 235.7,51.6 240.9,51.6 246.1,51.2 251.4,50.9 256.6,49.9 261.8,49.1 267.0,49.0 272.2,49.1 277.5,48.8 282.7,48.4 287.9,48.3 293.1,47.5 298.3,46.8 303.6,46.0 308.8,44.7 314.0,43.0\" fill=\"none\" stroke=\"#2980b9\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,29.0 11.2,28.4 16.4,27.3 21.7,27.8 26.9,28.6 32.1,28.7 37.3,27.9 42.5,25.9 47.8,23.1 53.0,20.4 58.2,18.5 63.4,16.6 68.6,17.0 73.9,17.0 79.1,17.8 84.3,18.8 89.5,20.2 94.7,21.0 100.0,23.6 105.2,25.6 110.4,27.9 115.6,30.7 120.8,32.5 126.1,33.1 131.3,35.0 136.5,36.8 141.7,39.8 146.9,43.5 152.2,47.8 157.4,51.6 162.6,53.9 167.8,53.4 173.1,52.3 178.3,50.7 183.5,47.9 188.7,48.2 193.9,50.7 199.2,52.4 204.4,54.4 209.6,57.7 214.8,58.0 220.0,56.3 225.3,55.7 230.5,52.7 235.7,49.1 240.9,46.1 246.1,44.3 251.4,43.0 256.6,41.9 261.8,41.7 267.0,43.5 272.2,45.0 277.5,44.2 282.7,44.5 287.9,44.8 293.1,42.6 298.3,41.7 303.6,41.3 308.8,39.6 314.0,36.2\" fill=\"none\" stroke=\"#c89b32\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,25.3 11.2,26.7 16.4,26.4 21.7,31.2 26.9,33.2 32.1,26.1 37.3,22.5 42.5,16.2 47.8,17.7 53.0,19.6 58.2,16.5 63.4,13.1 68.6,18.2 73.9,17.7 79.1,23.3 84.3,21.6 89.5,20.2 94.7,22.2 100.0,30.9 105.2,33.2 110.4,33.2 115.6,34.0 120.8,30.9 126.1,34.3 131.3,42.2 136.5,42.2 141.7,49.0 146.9,49.9 152.2,55.5 157.4,61.2 162.6,54.1 167.8,46.2 173.1,44.5 178.3,47.3 183.5,47.6 188.7,55.5 193.9,58.3 199.2,53.3 204.4,57.2 209.6,64.0 214.8,57.2 220.0,49.6 225.3,50.5 230.5,42.3 235.7,46.0 240.9,42.3 246.1,40.6 251.4,43.7 256.6,36.7 261.8,45.1 267.0,51.3 272.2,48.2 277.5,39.7 282.7,38.3 287.9,46.8 293.1,40.0 298.3,43.9 303.6,37.4 308.8,30.1 314.0,29.5\" fill=\"none\" stroke=\"#0d2137\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><div class=\"sct-ma\"><span style=\"color:#c89b32\">5MA 1722.0</span><span style=\"color:#2980b9\">20MA 1602.3</span><span style=\"color:#7f8c8d\">120MA 1938.3</span></div></div>", "6285": "<div class=\"sc-tech\"><div class=\"sct-row\"><span class=\"sct-px\">收盤 252.0</span><span class=\"sct-tv\">日均成交值 49 億元</span><span class=\"sct-sig\" style=\"background:#7f8c8d\">均線糾結</span></div><svg class=\"sct-svg\" viewBox=\"0 0 320 70\" preserveAspectRatio=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"6.0,14.1 11.2,13.8 16.4,13.5 21.7,13.4 26.9,13.3 32.1,13.2 37.3,13.2 42.5,13.2 47.8,13.0 53.0,12.9 58.2,13.0 63.4,13.0 68.6,13.0 73.9,13.0 79.1,13.0 84.3,12.8 89.5,12.6 94.7,12.4 100.0,12.3 105.2,12.2 110.4,12.2 115.6,12.1 120.8,12.1 126.1,12.2 131.3,12.4 136.5,12.5 141.7,12.8 146.9,13.2 152.2,13.6 157.4,14.1 162.6,14.5 167.8,14.9 173.1,15.4 178.3,15.8 183.5,16.3 188.7,16.8 193.9,17.4 199.2,17.9 204.4,18.5 209.6,19.1 214.8,19.8 220.0,20.4 225.3,21.0 230.5,21.6 235.7,22.1 240.9,22.4 246.1,22.7 251.4,23.1 256.6,23.3 261.8,23.7 267.0,24.0 272.2,24.4 277.5,24.7 282.7,25.0 287.9,25.4 293.1,25.7 298.3,25.9 303.6,26.0 308.8,26.0 314.0,25.9\" fill=\"none\" stroke=\"#9aa7b4\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,22.9 11.2,23.3 16.4,23.5 21.7,23.9 26.9,24.1 32.1,24.5 37.3,24.7 42.5,24.3 47.8,23.9 53.0,23.4 58.2,22.8 63.4,21.9 68.6,21.3 73.9,20.4 79.1,19.9 84.3,18.9 89.5,18.1 94.7,17.5 100.0,16.9 105.2,17.1 110.4,17.2 115.6,17.2 120.8,17.3 126.1,17.4 131.3,18.1 136.5,18.6 141.7,19.6 146.9,21.0 152.2,23.1 157.4,25.9 162.6,28.1 167.8,30.2 173.1,31.7 178.3,33.6 183.5,35.0 188.7,37.3 193.9,39.1 199.2,40.4 204.4,42.0 209.6,43.7 214.8,45.3 220.0,46.3 225.3,48.1 230.5,49.1 235.7,49.4 240.9,49.5 246.1,49.2 251.4,49.0 256.6,47.9 261.8,46.7 267.0,46.1 272.2,45.8 277.5,45.8 282.7,45.1 287.9,44.9 293.1,44.2 298.3,43.4 303.6,42.5 308.8,40.6 314.0,38.3\" fill=\"none\" stroke=\"#2980b9\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,26.7 11.2,25.5 16.4,24.1 21.7,23.5 26.9,23.3 32.1,23.0 37.3,22.1 42.5,20.8 47.8,18.0 53.0,15.5 58.2,13.0 63.4,10.0 68.6,10.4 73.9,10.7 79.1,12.7 84.3,12.9 89.5,14.8 94.7,14.7 100.0,15.5 105.2,16.8 110.4,19.7 115.6,21.9 120.8,23.2 126.1,25.4 131.3,27.4 136.5,28.6 141.7,31.5 146.9,35.6 152.2,40.9 157.4,46.6 162.6,51.2 167.8,52.6 173.1,53.3 178.3,52.8 183.5,49.4 188.7,49.5 193.9,50.4 199.2,49.5 204.4,49.1 209.6,51.6 214.8,51.9 220.0,50.6 225.3,53.7 230.5,53.5 235.7,50.1 240.9,45.5 246.1,43.3 251.4,39.5 256.6,36.2 261.8,35.5 267.0,37.6 272.2,39.0 277.5,40.3 282.7,41.4 287.9,42.4 293.1,41.7 298.3,40.6 303.6,36.5 308.8,31.3 314.0,24.9\" fill=\"none\" stroke=\"#c89b32\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,23.6 11.2,25.6 16.4,20.9 21.7,24.2 26.9,22.1 32.1,22.4 37.3,20.9 42.5,14.2 47.8,10.4 53.0,9.5 58.2,10.1 63.4,6.0 68.6,16.0 73.9,12.2 79.1,19.2 84.3,11.0 89.5,16.0 94.7,15.4 100.0,16.0 105.2,25.6 110.4,25.6 115.6,26.8 120.8,21.8 126.1,27.1 131.3,35.6 136.5,31.8 141.7,41.2 146.9,42.6 152.2,53.5 157.4,64.0 162.6,54.6 167.8,48.2 173.1,46.4 178.3,50.5 183.5,47.0 188.7,55.5 193.9,52.6 199.2,42.0 204.4,48.5 209.6,59.6 214.8,56.7 220.0,46.4 225.3,57.6 230.5,47.3 235.7,42.6 240.9,33.8 246.1,35.3 251.4,38.2 256.6,31.2 261.8,39.1 267.0,44.4 272.2,42.0 277.5,44.7 282.7,36.8 287.9,44.4 293.1,40.6 298.3,36.5 303.6,24.2 308.8,10.7 314.0,12.7\" fill=\"none\" stroke=\"#0d2137\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><div class=\"sct-ma\"><span style=\"color:#c89b32\">5MA 231.2</span><span style=\"color:#2980b9\">20MA 208.4</span><span style=\"color:#7f8c8d\">120MA 229.5</span></div></div>", "6690": "<div class=\"sc-tech\"><div class=\"sct-row\"><span class=\"sct-px\">收盤 333.0</span><span class=\"sct-tv\">日均成交值 9 億元</span><span class=\"sct-sig\" style=\"background:#7f8c8d\">均線糾結</span></div><svg class=\"sct-svg\" viewBox=\"0 0 320 70\" preserveAspectRatio=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"6.0,64.0 11.2,64.0 16.4,63.9 21.7,63.9 26.9,63.9 32.1,63.8 37.3,63.8 42.5,63.8 47.8,63.8 53.0,63.8 58.2,63.7 63.4,63.7 68.6,63.7 73.9,63.6 79.1,63.6 84.3,63.6 89.5,63.6 94.7,63.5 100.0,63.5 105.2,63.4 110.4,63.4 115.6,63.3 120.8,63.3 126.1,63.2 131.3,63.1 136.5,63.1 141.7,63.0 146.9,63.0 152.2,62.9 157.4,62.9 162.6,62.8 167.8,62.8 173.1,62.7 178.3,62.6 183.5,62.5 188.7,62.3 193.9,62.2 199.2,62.2 204.4,62.2 209.6,62.1 214.8,62.1 220.0,62.0 225.3,62.0 230.5,62.0 235.7,62.0 240.9,61.9 246.1,61.7 251.4,61.6 256.6,61.4 261.8,61.1 267.0,60.7 272.2,60.4 277.5,60.1 282.7,59.7 287.9,59.3 293.1,58.9 298.3,58.5 303.6,58.1 308.8,57.6 314.0,57.1\" fill=\"none\" stroke=\"#9aa7b4\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,63.3 11.2,63.1 16.4,62.9 21.7,62.7 26.9,62.5 32.1,62.3 37.3,62.1 42.5,61.9 47.8,61.6 53.0,61.4 58.2,61.1 63.4,60.8 68.6,60.5 73.9,60.4 79.1,60.6 84.3,60.6 89.5,60.7 94.7,60.6 100.0,60.7 105.2,60.6 110.4,60.4 115.6,60.1 120.8,60.0 126.1,59.8 131.3,59.6 136.5,59.3 141.7,59.1 146.9,58.9 152.2,58.8 157.4,58.7 162.6,58.6 167.8,58.4 173.1,58.2 178.3,58.1 183.5,57.5 188.7,56.6 193.9,56.1 199.2,55.9 204.4,55.9 209.6,56.0 214.8,56.1 220.0,56.0 225.3,55.8 230.5,55.7 235.7,55.7 240.9,55.5 246.1,54.9 251.4,54.2 256.6,53.0 261.8,51.4 267.0,49.5 272.2,47.8 277.5,45.8 282.7,43.7 287.9,42.3 293.1,40.8 298.3,38.6 303.6,36.5 308.8,33.8 314.0,31.5\" fill=\"none\" stroke=\"#2980b9\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,59.8 11.2,60.0 16.4,59.9 21.7,60.5 26.9,60.8 32.1,61.0 37.3,61.1 42.5,61.2 47.8,61.3 53.0,61.2 58.2,61.2 63.4,61.0 68.6,60.9 73.9,60.5 79.1,60.6 84.3,60.5 89.5,60.6 94.7,60.5 100.0,60.5 105.2,59.6 110.4,59.0 115.6,57.8 120.8,57.3 126.1,57.0 131.3,56.8 136.5,56.5 141.7,56.9 146.9,56.8 152.2,57.2 157.4,57.7 162.6,58.3 167.8,58.4 173.1,58.3 178.3,57.6 183.5,55.7 188.7,52.6 193.9,51.2 199.2,51.2 204.4,52.0 209.6,53.6 214.8,57.0 220.0,57.7 225.3,57.1 230.5,56.1 235.7,55.8 240.9,54.1 246.1,52.3 251.4,50.2 256.6,46.4 261.8,40.6 267.0,34.4 272.2,30.0 277.5,24.8 282.7,20.3 287.9,19.2 293.1,17.5 298.3,14.3 303.6,14.1 308.8,12.6 314.0,10.4\" fill=\"none\" stroke=\"#c89b32\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"6.0,60.2 11.2,60.7 16.4,60.6 21.7,61.1 26.9,61.2 32.1,61.2 37.3,61.5 42.5,61.2 47.8,61.4 53.0,60.9 58.2,60.9 63.4,60.4 68.6,60.7 73.9,59.4 79.1,61.7 84.3,60.4 89.5,60.9 94.7,60.2 100.0,59.3 105.2,57.3 110.4,57.3 115.6,54.9 120.8,57.6 126.1,57.8 131.3,56.3 136.5,55.7 141.7,56.8 146.9,57.3 152.2,59.6 157.4,59.3 162.6,58.3 167.8,57.6 173.1,56.7 178.3,56.0 183.5,49.8 188.7,43.0 193.9,50.5 199.2,56.8 204.4,59.9 209.6,58.0 214.8,59.8 220.0,53.9 225.3,53.7 230.5,55.0 235.7,56.3 240.9,51.5 246.1,44.8 251.4,43.4 256.6,35.9 261.8,27.6 267.0,20.5 272.2,22.9 277.5,17.4 282.7,13.1 287.9,21.9 293.1,12.3 298.3,6.6 303.6,16.2 308.8,6.0 314.0,10.5\" fill=\"none\" stroke=\"#0d2137\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><div class=\"sct-ma\"><span style=\"color:#c89b32\">5MA 333.6</span><span style=\"color:#2980b9\">20MA 268.6</span><span style=\"color:#7f8c8d\">120MA 189.5</span></div></div>"};</script>
+<script>
+(function(){
+'use strict';
+
+const R_COL = {"認同前景": "#b8860b", "持續關注": "#1a9e8f", "有趣題材": "#2980b9", "背景提及": "#7f8c8d", "保留觀察": "#884400"};
+const R_LV  = {"認同前景": 5, "持續關注": 4, "有趣題材": 3, "背景提及": 2, "保留觀察": 1};
+const RATINGS = Object.keys(R_COL);
+
+function convBar(r){
+  const lv=R_LV[r]||0, col=R_COL[r]||'#ccc';
+  return Array.from({length:5},(_,i)=>
+    `<span class="cb-dot" style="background:${i<lv?col:'#dde2ea'}"></span>`
+  ).join('');
+}
+
+/* ── 1. Stock cards ──────────────────────────────────────────── */
+const report = document.getElementById('report');
+if(report){
+  [...report.querySelectorAll('h3')].forEach(h3=>{
+    const txt=h3.textContent.trim();
+    let code='',name='';
+    const m1=txt.match(/^\[(.+?)\]\s*(.+)/);
+    if(m1){code=m1[1];name=m1[2].trim();}
+    else{const m2=txt.match(/^([A-Za-z0-9][A-Za-z0-9/]*)\s+(.+)/);if(m2){code=m2[1];name=m2[2].trim();}}
+    if(!code||!name) return;
+
+    const sibs=[];
+    let el=h3.nextElementSibling;
+    while(el && !['H1','H2','H3'].includes(el.tagName)){ sibs.push(el); el=el.nextElementSibling; }
+
+    let rating='', theme='';
+    sibs.forEach(s=>{
+      const t=s.textContent;
+      if(!rating && t.includes('主持人態度')) for(const r of RATINGS) if(t.includes(r)){rating=r;break;}
+      if(!theme  && t.includes('產業主題')){
+        const tm=t.match(/產業主題[：:]\s*([^；;。]{2,25})/);
+        if(tm) theme=tm[1].replace(/[\[\]【】（）()]/g,'').trim();
+      }
+    });
+
+    const card=document.createElement('details');
+    card.className='stock-card';
+    const rHtml=rating?`<span class="sc-rtxt" style="color:${R_COL[rating]}">${rating}</span><span class="sc-bars">${convBar(rating)}</span>`:'';
+    const tHtml=theme?`<span class="sc-theme">${theme}</span>`:'';
+    card.innerHTML=`<summary><span class="sc-code">[${code}]</span><span class="sc-name">${name}</span>${tHtml}<span class="sc-right">${rHtml}<span class="sc-chev">▼</span></span></summary><div class="sc-body"></div>`;
+    const body=card.querySelector('.sc-body');
+    const tech=(window.__TECH__||{})[code.toUpperCase()];
+    if(tech){ const w=document.createElement('div'); w.innerHTML=tech; while(w.firstChild) body.appendChild(w.firstChild); }
+    sibs.forEach(s=>body.appendChild(s));
+    h3.parentNode.insertBefore(card,h3); h3.remove();
+  });
+}
+
+/* ── 2. Holdings bar chart ───────────────────────────────────── */
+if(report){
+  report.querySelectorAll('table').forEach(tbl=>{
+    const ths=[...tbl.querySelectorAll('thead th')].map(t=>t.textContent.trim());
+    const pi=ths.findIndex(t=>t.includes('比重'));
+    if(pi<0) return;
+    const rows=[...tbl.querySelectorAll('tbody tr')];
+    if(!rows.length) return;
+    const chart=document.createElement('div');
+    chart.className='hc-chart';
+    rows.forEach(tr=>{
+      const c=[...tr.querySelectorAll('td')].map(td=>td.textContent.trim());
+      if(!c[0]) return;
+      const pn=parseFloat(c[pi])||0;
+      chart.innerHTML+=`<div class="hc-row"><div><span class="hc-name">${c[0]}</span><span class="hc-theme">${c[1]||''}</span></div><div class="hc-track"><div class="hc-fill" style="width:${Math.min(pn,100)}%"></div><span class="hc-lbl">${c[pi]}</span></div></div>`;
+    });
+    tbl.parentNode.insertBefore(chart,tbl); tbl.remove();
+  });
+}
+
+/* ── 3. TOC ──────────────────────────────────────────────────── */
+const tocD=document.getElementById('toc-d');
+const tocM=document.getElementById('toc-m');
+if(report && tocD){
+  const heads=[...report.querySelectorAll('h1')];
+  heads.forEach((h,i)=>{
+    h.id='s'+i;
+    const label=h.textContent.replace(/^[零一二三四五六七八九十]+[、.．]\s*/,'').replace(/^[一-龥]+、/,'').trim();
+    [tocD,tocM].forEach(ul=>{
+      if(!ul) return;
+      const li=document.createElement('li');
+      li.innerHTML=`<a href="#s${i}">${label}</a>`;
+      ul.appendChild(li);
+    });
+  });
+
+  let ticking=false;
+  window.addEventListener('scroll',()=>{
+    if(ticking) return; ticking=true;
+    requestAnimationFrame(()=>{
+      const sy=window.scrollY+130;
+      let active=heads[0];
+      heads.forEach(h=>{ if(h.offsetTop<=sy) active=h; });
+      if(active){
+        document.querySelectorAll('.toc-list a,.toc-mob a').forEach(a=>{
+          a.classList.toggle('tac', a.getAttribute('href')==='#'+active.id);
+        });
+      }
+      ticking=false;
+    });
+  },{passive:true});
+}
+
+/* ── 4. Rating badges ────────────────────────────────────────── */
+const BADGE_MAP = {"認同前景": "#b8860b", "持續關注": "#1a9e8f", "有趣題材": "#2980b9", "背景提及": "#7f8c8d", "保留觀察": "#884400", "強關聯": "#c0392b", "中關聯": "#e67e22", "弱關聯": "#95a5a6", "過熱慎追": "#e74c3c", "趨勢發酵中": "#27ae60", "低度關注尚未爆發": "#5d8aa8", "震盪整理等待": "#f39c12", "強牛": "#1e8449", "牛中帶熊": "#27ae60", "牛熊拉鋸": "#7f8c8d", "熊中帶牛": "#e67e22", "強熊": "#c0392b", "多頭排列": "#1e8449", "空頭排列": "#c0392b", "均線糾結": "#7f8c8d"};
+(function applyBadges(root){
+  const tags=Object.keys(BADGE_MAP).sort((a,b)=>b.length-a.length);
+  const re=new RegExp('\\[('+(tags.map(t=>t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|'))+')'+'\\]','g');
+  const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,null);
+  const nodes=[];let n;while(n=walker.nextNode())nodes.push(n);
+  nodes.forEach(tn=>{
+    if(!re.test(tn.textContent))return;re.lastIndex=0;
+    const frag=document.createDocumentFragment();
+    let last=0,m;
+    while((m=re.exec(tn.textContent))!==null){
+      if(m.index>last)frag.appendChild(document.createTextNode(tn.textContent.slice(last,m.index)));
+      const sp=document.createElement('span');
+      sp.style.cssText='display:inline-block;padding:2px 9px;border-radius:10px;font-size:.75em;font-weight:700;color:white;background:'+BADGE_MAP[m[1]]+';margin:0 3px;vertical-align:middle';
+      sp.textContent=m[1];frag.appendChild(sp);last=m.index+m[0].length;
+    }
+    if(last<tn.textContent.length)frag.appendChild(document.createTextNode(tn.textContent.slice(last)));
+    tn.parentNode.replaceChild(frag,tn);
+  });
+})(report||document.body);
+
+/* ── 5. Smooth scroll ────────────────────────────────────────── */
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',e=>{
+    const t=document.querySelector(a.getAttribute('href'));
+    if(!t) return; e.preventDefault();
+    t.scrollIntoView({behavior:'smooth',block:'start'});
+  });
+});
+
+})();
+</script>
+</body>
+</html>
